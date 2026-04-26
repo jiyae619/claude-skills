@@ -18,6 +18,12 @@ A small collection of Claude Code skills I use day-to-day, mostly for design wor
 - **`emil-design-eng/`** — Emil Kowalski's design engineering philosophy. Source: [github.com/emilkowalski/skill](https://github.com/emilkowalski/skill). For deeper context, see Emil's course at [animations.dev](https://animations.dev/).
 - **`make-interfaces-feel-better/`** — Jakub Krehel's "Details that make interfaces feel better." Source: [github.com/jakubkrehel/make-interfaces-feel-better](https://github.com/jakubkrehel/make-interfaces-feel-better).
 
+## Companion skills (install separately)
+
+The design suite calls into a few skills that aren't redistributed here. Install them from their official sources before using `diverge` or the `design` dispatcher's BUILD path:
+
+- **`frontend-design`** (Anthropic, Apache 2.0) — distinctive production-grade UI generator. Source: [anthropics/skills](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md). The `diverge` skill treats `frontend-design`'s philosophy as the quality bar for every direction it proposes, and `design` invokes it for from-scratch builds.
+
 ## Install
 
 Skills go in `~/.claude/skills/` (global, all projects) or `<project>/.claude/skills/` (scoped to one project).
