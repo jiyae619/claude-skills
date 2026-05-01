@@ -178,4 +178,15 @@ When the synthesis above isn't enough:
 - **`emil-design-eng/SKILL.md`** — Emil Kowalski's full philosophy. Spring animations, clip-path techniques, gesture interactions, CSS transform mastery, performance rules, the Sonner build principles, debugging animations.
 - **[AI Interaction Atlas](https://github.com/quietloudlab/ai-interaction-atlas)** (Brandon Harwood / quietloudlab) — taxonomy and per-task UX notes for AI interaction design. AI tasks, human tasks, constraints, touchpoints. Browsable at [ai-interaction.com/atlas](https://ai-interaction.com/atlas).
 - **[DESIGN.md spec](https://github.com/google-labs-code/design.md)** (Google Labs) — per-project design-token format (YAML frontmatter + prose). When a project ships a `DESIGN.md`, the four working skills should Read it first for *locked tokens*, then apply `design-lib.md` for *craft principles*. Spec at [stitch.withgoogle.com/docs/design-md](https://stitch.withgoogle.com/docs/design-md/specification).
-- **`make-interfaces-feel-better/SKILL.md`** — jakubkrehel's polish details. Concentric radius worked examples, optical alignment, contextual icon animations with specific values, scale-on-press patterns.
+
+### Inspiration sources
+
+Browsable galleries for visual references — not Read by the agent, for the user (and `explore`) to point at when generating directions:
+
+- **[godly.website](https://godly.website)** — frontier aesthetics, distinctive and bold design.
+- **[Awwwards](https://www.awwwards.com)** — established, craft- and innovation-judged. Broad coverage.
+- **[Httpster](https://httpster.net)** — taste-driven curation, less corporate / more indie.
+- **[SiteInspire](https://www.siteinspire.com)** — categorized by industry, style, and type. Useful when you know the vibe but not the example.
+- **[Land-book](https://land-book.com)** — landing-page focused.
+
+When `explore` proposes a direction, cite a specific page from one of these so the user can look at the same reference.

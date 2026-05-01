@@ -23,18 +23,30 @@ For deeper craft on motion personality or specific techniques, Read `../emil-des
 ## Rules
 
 1. **Be expansive.** Present 2–4 distinct directions when possible.
-2. **When given a reference**, analyze it for:
-   - Palette (specific hex values — no approximation)
+2. **When given a reference URL, render it before analyzing.** Use the Playwright MCP tools (`playwright_navigate` then `playwright_screenshot`) to capture the live page, then Read the screenshot file. Don't rely on WebFetch text/HTML alone — the visual is the reference. For static images the user pastes, Read them directly. Then analyze for:
+   - Palette (specific hex values — no approximation; pull from the rendered screenshot, not from CSS class names)
    - Typography (font stack, weights, sizes, tracking)
    - Spacing rhythm (padding, margin, grid)
    - Iconography (style, stroke weight, fill, roundness)
    - Surface treatment (shadows, borders, gradients, blur)
-   - Motion personality (snappy, elegant, playful)
+   - Motion personality — note: a screenshot is static; check the page's CSS or scroll a second screenshot for transitions if motion is central to the reference
    - Vibe in one sentence
 3. **Name each direction** evocatively — "Quiet Confidence", "Clinical Precision", "Warm Craft" — not generic labels like "Option A".
 4. **Show, don't just tell** — write actual CSS/HTML snippets so the user sees the differences.
 5. **Iconography is a first-class lever.** For each direction, recommend a library from `design-lib.md` §Iconography.
 6. **No commits.** Present options. The user picks; we move to `design` or `pinpoint`.
+
+## Inspiration sources
+
+If the user hasn't shared a reference and is starting cold, suggest browsing one of these galleries (the user opens them — don't try to crawl whole gallery indexes; they're too long):
+
+- [godly.website](https://godly.website) — frontier aesthetics, distinctive design
+- [Awwwards](https://www.awwwards.com) — established, craft-judged
+- [Httpster](https://httpster.net) — taste-driven, less corporate
+- [SiteInspire](https://www.siteinspire.com) — categorized by industry/style
+- [Land-book](https://land-book.com) — landing-page focused
+
+Once the user shares a specific URL from one of these (or anywhere else), follow rule 2 — render with Playwright, screenshot, Read the image, then analyze. When you propose a direction cold, cite a specific page so the user can see what you're matching to. Full list lives in `../design-lib.md` under "Inspiration sources."
 
 ## Reference analysis format
 
