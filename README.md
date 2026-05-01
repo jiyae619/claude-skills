@@ -51,7 +51,7 @@ Skills go in `~/.claude/skills/` (global, all projects) or `<project>/.claude/sk
 ### Global install
 
 ```bash
-git clone https://github.com/AsimSayed/claude-skills.git ~/.claude-skills-source
+git clone https://github.com/jiyae619/claude-skills.git ~/.claude-skills-source
 cp -r ~/.claude-skills-source/skills/* ~/.claude/skills/
 ```
 
