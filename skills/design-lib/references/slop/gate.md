@@ -1,6 +1,6 @@
 # Slop gate
 
-The single registry of what to avoid. It is the AI Slop Taxonomy (Vibe Design Lab, v0.1): 62 entries across 8 Parts. No other file in the suite keeps its own anti-slop list. Run this gate before a build (on the brief) and after a build (on the output).
+The single registry of what to avoid. It is the AI Slop Taxonomy (Vibe Design Lab, v0.1): 62 entries across 8 Parts. No other file in the suite keeps its own anti-slop list. Run this gate before a build (on the brief) and after a build (on the output). Read this file at both moments: the second read is the point where steps get skipped when they are done from memory.
 
 ## What an entry holds
 

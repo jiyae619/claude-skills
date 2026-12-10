@@ -58,7 +58,7 @@ Write these before any code. They give you a checkpoint to redirect before work 
 4. **Named picks:** name the choices with real keywords from the taxonomies (page type, movement, hero composition, type roles, color strategy), so the user can redirect precisely.
 5. **The one bold decision:** typography, color, motion or layout. Name it. For greenfield work commit to a direction (brutally minimal, maximalist, editorial, brutalist, soft, industrial, or something invented that fits). Ask what makes it unforgettable.
 
-Then run the **slop gate on the brief** (`gate.md`, before-build steps) and fix the strong hits.
+Then run the **slop gate on the brief**: Read `../design-lib/references/slop/gate.md` now (do not work from memory), look up every named pick and every font, color strategy and layout in `references/slop/_index.md`, and fix the strong hits. The gate is a condition of building: do not start Step 2 until this is done and its result is written under the brief.
 
 ## Step 2: Build
 
@@ -121,9 +121,9 @@ These came from `ce-frontend-design` and are not covered by the 62 entries. They
 4. **Comment only the why**, never the what. Identifiers explain themselves.
 5. **A reusable component gets a deliberate props interface.** Apply `/codebase-design` to it. That skill is about code architecture and is separate from this one.
 
-## Step 3: Slop gate on the output
+## Step 3: Slop gate on the output (required)
 
-Run `gate.md` after building: `python3 -I ../design-lib/scripts/slop_check.py <files>` for code and hybrid entries, then a read of the screenshot and copy for the judgment entries it lists (for example the cream, serif and warm-accent default). Strong findings block "done" until fixed or justified. Weak findings are reported as advisories.
+Read `../design-lib/references/slop/gate.md` again (a second read, not a recollection of the first), then run it after building: `python3 -I ../design-lib/scripts/slop_check.py <files>` for code and hybrid entries, then a read of the screenshot and copy for the judgment entries it lists (for example the cream, serif and warm-accent default). Strong findings block "done" until fixed or justified. Weak findings are reported as advisories.
 
 ## Step 4: Litmus checks
 
@@ -157,5 +157,7 @@ If the user adjusted a choice during the build (a color, a font, a motion cap), 
 
 Start with:
 > **Design mode**: building [feature or component]
+
+A build is not reported as done without a **Slop gate** line in the final message: the script's entry count and exit status, each `confirm` hit you kept or dismissed with the reason, and the judgment entries you decided by eye. If you did not run the script, say so instead of calling the build clean.
 
 Show the brief, then build. After the build, suggest the next phase: `pinpoint` if specific elements need refinement, `review` if it is near ship-ready.
