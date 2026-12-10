@@ -42,7 +42,7 @@ def slop_names():
 def record(tax, name):
     for f in sorted(glob.glob(os.path.join(REF, 'taxonomy', tax, 'P*.md'))):
         t = open(f, encoding='utf-8').read()
-        m = re.search(r'(?m)^#### ' + re.escape(name) + r'(?: \([^)]*\))?\s+`[^`]+`\n((?:- .*\n?)+)', t)
+        m = re.search(r'(?m)^#### ' + re.escape(name) + r'(?: \((?:[^()]|\([^()]*\))*\))?(?:[ \t]+`[^`]+`)?[ \t]*\n((?:- .*\n?)+)', t)
         if m:
             return m.group(1).strip()
     return ''
