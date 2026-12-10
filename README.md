@@ -40,6 +40,7 @@ Any `*.local.md` file is git-ignored. Skills load one when it sits next to them 
 ### Credits absorbed into `design-lib/core.md`
 
 - Jakub Krehel's [Details that make interfaces feel better](https://github.com/jakubkrehel/make-interfaces-feel-better) — most of the polish principles (concentric radius, optical alignment, hit areas, scale-on-press, tabular numbers, text wrapping, image outlines) and the contextual icon-animation recipe (verbatim) are now in `design-lib/core.md`. The standalone skill was retired to avoid duplication; attribution stays here.
+- Kieran Klaassen's [compound-engineering plugin](https://github.com/EveryInc/compound-engineering-plugin) (Every, MIT) — the `ce-frontend-design` skill's context detection, brief, context modules (landing, app, component), litmus checks and screenshot-verification cascade are adapted into `design/SKILL.md`. The upstream skill is not shipped here; attribution stays here.
 
 ## External references (not installed — linked from `design-lib/core.md`)
 
