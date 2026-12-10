@@ -1,0 +1,287 @@
+# Visual Asset Taxonomy index (284 keywords)
+name | Korean alias | part and category. Open the matching P-file for the full record.
+
+- Etching | 에칭 | P1 Printmaking & Drawing
+- Engraving | 인그레이빙 | P1 Printmaking & Drawing
+- Woodcut | 목판화풍 | P1 Printmaking & Drawing
+- Linocut | 리노컷 | P1 Printmaking & Drawing
+- Lithograph | 석판화풍 | P1 Printmaking & Drawing
+- Screenprint | 실크스크린풍 | P1 Printmaking & Drawing
+- Risograph | 리소그래프풍 | P1 Printmaking & Drawing
+- Ink Drawing | 잉크 드로잉 | P1 Printmaking & Drawing
+- Ink Wash | 수묵/잉크 워시 | P1 Printmaking & Drawing
+- Pencil Sketch | 연필 스케치 | P1 Printmaking & Drawing
+- Charcoal Drawing | 목탄 드로잉 | P1 Printmaking & Drawing
+- Watercolor | 수채화풍 | P1 Printmaking & Drawing
+- Gouache | 과슈풍 | P1 Printmaking & Drawing
+- Collage Illustration | 콜라주 일러스트 | P1 Printmaking & Drawing
+- Cut-paper Illustration | 컷페이퍼 일러스트 | P1 Printmaking & Drawing
+- Flat Vector Illustration | 플랫 벡터 일러스트 | P1 Printmaking & Drawing
+- Cyanotype | 시아노타입 | P1 Printmaking & Drawing
+- Ukiyo-e | 우키요에 | P1 Printmaking & Drawing
+- Letterpress | 레터프레스 | P1 Printmaking & Drawing
+- Technical Illustration | 테크니컬 일러스트 | P1 Specialized Illustration
+- Scientific Illustration | 과학 일러스트 | P1 Specialized Illustration
+- Botanical Illustration | 식물 세밀화 | P1 Specialized Illustration
+- Anatomical Illustration | 해부학 일러스트 | P1 Specialized Illustration
+- Medical Illustration | 의학 일러스트 | P1 Specialized Illustration
+- Cartographic Illustration | 지도학적 일러스트 | P1 Specialized Illustration
+- Vector Illustration | 벡터 일러스트 | P1 Digital Illustration
+- Flat Design | 플랫 디자인 | P1 Digital Illustration
+- Isometric Illustration | 아이소메트릭 일러스트 | P1 Digital Illustration
+- Pixel Art | 픽셀 아트 | P1 Digital Illustration
+- Concept Art | 컨셉 아트 | P1 Digital Illustration
+- Editorial Illustration | 에디토리얼 일러스트 | P1 Digital Illustration
+- Children's Book Illustration | 동화 일러스트 | P1 Digital Illustration
+- Sticker Art | 스티커 아트 | P1 Digital Illustration
+- Fashion Illustration | 패션 일러스트 | P1 Digital Illustration
+- Geometric Illustration | 기하학적 일러스트 | P1 Digital Illustration
+- Infographic | 인포그래픽 | P1 Digital Illustration
+- Blueprint | 블루프린트 | P1 Digital Illustration
+- Iconography | 아이콘/픽토그램 | P1 Digital Illustration
+- Anime | 애니메이션 | P1 Anime & Cartoon
+- Manga | 만화 | P1 Anime & Cartoon
+- Cel Shading | 셀 셰이딩 | P1 Anime & Cartoon
+- 90s Anime | 90년대 애니메이션 | P1 Anime & Cartoon
+- Pixar-style 3D | 픽사 스타일 3D | P1 Anime & Cartoon
+- Classic 2D Animation | 클래식 2D 애니 | P1 Anime & Cartoon
+- Western Cartoon | 서양 카툰 | P1 Anime & Cartoon
+- Comic Book Art | 코믹북 아트 | P1 Anime & Cartoon
+- 3D Render | 3D 렌더 | P1 3D Render Style
+- Clay Render | 클레이 렌더 | P1 3D Render Style
+- Wireframe Render | 와이어프레임 렌더 | P1 3D Render Style
+- Low-poly | 로우폴리 | P1 3D Render Style
+- Isometric Render | 아이소메트릭 렌더 | P1 3D Render Style
+- Voxel | 복셀 | P1 3D Render Style
+- Toon Render | 툰 렌더 | P1 3D Render Style
+- Ambient Occlusion Render | 앰비언트 오클루전 렌더 | P1 3D Render Style
+- Ray-traced Render | 레이트레이스 렌더 | P1 3D Render Style
+- Photoreal Render | 포토리얼 렌더 | P1 3D Render Style
+- Claymation | 클레이메이션 | P1 3D Render Style
+- Origami / Papercraft | 오리가미/페이퍼크래프트 | P1 3D Render Style
+- Matte Finish | 매트 마감 | P1 3D Material Finish
+- Glossy Finish | 글로시 마감 | P1 3D Material Finish
+- Glass Material | 유리 재질 | P1 3D Material Finish
+- Frosted Glass Material | 프로스티드 글래스 | P1 3D Material Finish
+- Chrome Material | 크롬 재질 | P1 3D Material Finish
+- Metallic Material | 금속 재질 | P1 3D Material Finish
+- Ceramic Material | 세라믹 재질 | P1 3D Material Finish
+- Plastic Material | 플라스틱 재질 | P1 3D Material Finish
+- Translucent Material | 반투명 재질 | P1 3D Material Finish
+- Holographic Material | 홀로그래픽 재질 | P1 3D Material Finish
+- Iridescent Material | 이리데슨트 재질 | P1 3D Material Finish
+- Studio Photography | 스튜디오 포토 | P1 Photography
+- Editorial Photography | 에디토리얼 포토 | P1 Photography
+- Documentary Photography | 다큐멘터리 포토 | P1 Photography
+- Street Photography | 스트릿 포토 | P1 Photography
+- Fashion Photography | 패션 포토 | P1 Photography
+- Food Photography | 푸드 포토 | P1 Photography
+- Macro Photography | 매크로 포토 | P1 Photography
+- Landscape Photography | 풍경 포토 | P1 Photography
+- Analog Film | 아날로그 필름 | P1 Photography
+- Cinestill | 시네스틸 | P1 Photography
+- Polaroid | 폴라로이드 | P1 Photography
+- B&W Photography | 흑백 사진 | P1 Photography
+- Double Exposure | 이중노출 | P1 Photography
+- Long Exposure | 장노출 | P1 Photography
+- Synthwave | 신스웨이브 | P1 Retro-Digital
+- Vaporwave | 베이퍼웨이브 | P1 Retro-Digital
+- Cyberpunk | 사이버펑크 | P1 Retro-Digital
+- Y2K Futurism | Y2K 퓨처리즘 | P1 Retro-Digital
+- Frutiger Aero | 프루티거 아에로 | P1 Retro-Digital
+- Digital Brutalism | 디지털 브루탈리즘 | P1 Retro-Digital
+- Mesh Gradient | 메시 그라디언트 | P1 Abstract & Generative
+- Aurora Gradient | 오로라 그라디언트 | P1 Abstract & Generative
+- Liquid Gradient | 리퀴드 그라디언트 | P1 Abstract & Generative
+- Grainy Gradient | 그레이니 그라디언트 | P1 Abstract & Generative
+- Blob Shape | 블롭 형태 | P1 Abstract & Generative
+- Metaball | 메타볼 | P1 Abstract & Generative
+- Membrane Form | 멤브레인 형태 | P1 Abstract & Generative
+- Particle Field | 파티클 필드 | P1 Abstract & Generative
+- Point Cloud | 포인트 클라우드 | P1 Abstract & Generative
+- Vector Field | 벡터 필드 | P1 Abstract & Generative
+- Flow Field | 플로우 필드 | P1 Abstract & Generative
+- Waveform | 웨이브폼 | P1 Abstract & Generative
+- Orbital System | 궤도 시스템 | P1 Abstract & Generative
+- Radial System | 방사형 시스템 | P1 Abstract & Generative
+- Spiral System | 나선형 시스템 | P1 Abstract & Generative
+- Topographic Lines | 지형 등고선 | P1 Abstract & Generative
+- Voronoi Cells | 보로노이 셀 | P1 Abstract & Generative
+- Crystalline Structure | 결정 구조 | P1 Abstract & Generative
+- Fractal Form | 프랙탈 형태 | P1 Abstract & Generative
+- Parametric Surface | 파라메트릭 표면 | P1 Abstract & Generative
+- Procedural Lines | 절차적 선 | P1 Abstract & Generative
+- Isometric | 아이소메트릭 | P2 Projection & Structural View
+- Axonometric | 축측 투영 | P2 Projection & Structural View
+- Orthographic | 정투영 | P2 Projection & Structural View
+- Oblique Projection | 사투영 | P2 Projection & Structural View
+- Eye Level | 아이 레벨 | P2 Projection & Structural View
+- Bird's Eye View | 조감/탑다운 | P2 Projection & Structural View
+- Worm's Eye View | 극저각 | P2 Projection & Structural View
+- Aerial/Drone | 항공/드론 | P2 Projection & Structural View
+- Over-the-Shoulder | 어깨 너머 | P2 Projection & Structural View
+- One-Point Perspective | 1점 투시 | P2 Projection & Structural View
+- Flat (2D) | 2D 평면 | P2 Projection & Structural View
+- Plan View | 평면도 | P2 Projection & Structural View
+- Elevation View | 입면도 | P2 Projection & Structural View
+- Top-down View | 탑다운 뷰 | P2 Projection & Structural View
+- Cutaway View | 컷어웨이 뷰 | P2 Projection & Structural View
+- Cross-section View | 단면도 | P2 Projection & Structural View
+- Exploded View | 분해도 | P2 Projection & Structural View
+- X-ray View | 엑스레이 뷰 | P2 Projection & Structural View
+- Transparent View | 투명 뷰 | P2 Projection & Structural View
+- Macro View | 매크로 뷰 | P2 Projection & Structural View
+- Microscopic View | 현미경 뷰 | P2 Projection & Structural View
+- Topographic View | 지형도식 뷰 | P2 Projection & Structural View
+- Shallow Depth of Field | 얕은 심도 | P2 Projection & Structural View
+- Deep Focus | 딥 포커스 | P2 Projection & Structural View
+- Tilt-Shift | 틸트시프트 | P2 Projection & Structural View
+- Schematic Diagram | 스키매틱 다이어그램 | P2 Diagrammatic Representation
+- Technical Diagram | 테크니컬 다이어그램 | P2 Diagrammatic Representation
+- Blueprint Diagram | 블루프린트 다이어그램 | P2 Diagrammatic Representation
+- System Diagram | 시스템 다이어그램 | P2 Diagrammatic Representation
+- Process Diagram | 프로세스 다이어그램 | P2 Diagrammatic Representation
+- Flow Diagram | 플로우 다이어그램 | P2 Diagrammatic Representation
+- Network Diagram | 네트워크 다이어그램 | P2 Diagrammatic Representation
+- Node-link Diagram | 노드-링크 다이어그램 | P2 Diagrammatic Representation
+- Circuit Diagram | 회로 다이어그램 | P2 Diagrammatic Representation
+- Architecture Diagram | 아키텍처 다이어그램 | P2 Diagrammatic Representation
+- Pipeline Diagram | 파이프라인 다이어그램 | P2 Diagrammatic Representation
+- Stack Diagram | 스택 다이어그램 | P2 Diagrammatic Representation
+- Layer Diagram | 레이어 다이어그램 | P2 Diagrammatic Representation
+- Component Diagram | 컴포넌트 다이어그램 | P2 Diagrammatic Representation
+- Annotation Diagram | 주석 다이어그램 | P2 Diagrammatic Representation
+- Measurement Diagram | 측정 다이어그램 | P2 Diagrammatic Representation
+- Spec Sheet Illustration | 스펙시트 일러스트 | P2 Diagrammatic Representation
+- Taxonomy Map | 택소노미 맵 | P2 Diagrammatic Representation
+- Constellation Diagram | 별자리형 다이어그램 | P2 Diagrammatic Representation
+- Centered | 중앙 배치 | P2 Composition & Framing
+- Rule of Thirds | 3분할 법칙 | P2 Composition & Framing
+- Asymmetric | 비대칭 | P2 Composition & Framing
+- Diagonal | 대각선 배치 | P2 Composition & Framing
+- Radial | 방사형 배치 | P2 Composition & Framing
+- Negative Space | 여백 | P2 Composition & Framing
+- Tight Crop | 타이트 크롭 | P2 Composition & Framing
+- Full Bleed | 풀 블리드 | P2 Composition & Framing
+- Frame-in-Frame | 프레임 인 프레임 | P2 Composition & Framing
+- Seamless Pattern | 심리스 패턴 | P2 Composition & Framing
+- Grid-Based | 그리드 기반 | P2 Composition & Framing
+- Layered/Overlap | 레이어드/겹침 | P2 Composition & Framing
+- Monoline | 모노라인 | P3 Linework & Stroke
+- Hairline | 헤어라인 | P3 Linework & Stroke
+- Outline Drawing | 아웃라인 드로잉 | P3 Linework & Stroke
+- Contour Line | 컨투어 라인 | P3 Linework & Stroke
+- Continuous Line | 연속선 드로잉 | P3 Linework & Stroke
+- Clean Vector Line | 클린 벡터 라인 | P3 Linework & Stroke
+- Hand-drawn Line | 핸드드로잉 라인 | P3 Linework & Stroke
+- Rough Ink Line | 거친 잉크 라인 | P3 Linework & Stroke
+- Technical Line | 테크니컬 라인 | P3 Linework & Stroke
+- Blueprint Line | 블루프린트 라인 | P3 Linework & Stroke
+- Engraved Line | 인그레이빙 라인 | P3 Linework & Stroke
+- Wireframe Line | 와이어프레임 라인 | P3 Linework & Stroke
+- Dashed Line | 파선 | P3 Linework & Stroke
+- Dotted Line | 도트 라인 | P3 Linework & Stroke
+- Hatching | 해칭 | P3 Tone & Shading
+- Cross-hatching | 크로스해칭 | P3 Tone & Shading
+- Stippling | 스티플링 | P3 Tone & Shading
+- Halftone Shading | 하프톤 음영 | P3 Tone & Shading
+- Screentone | 스크린톤 | P3 Tone & Shading
+- Dithered Shading | 디더링 음영 | P3 Tone & Shading
+- Ink Wash Shading | 잉크 워시 음영 | P3 Tone & Shading
+- Gradient Shading | 그라디언트 음영 | P3 Tone & Shading
+- Flat Fill | 플랫 필 | P3 Tone & Shading
+- Soft Shading | 소프트 셰이딩 | P3 Tone & Shading
+- Contour Shading | 컨투어 음영 | P3 Tone & Shading
+- Chiaroscuro | 키아로스쿠로 | P3 Tone & Shading
+- Monochrome | 모노크롬 | P3 Color Treatment
+- Duotone | 듀오톤 | P3 Color Treatment
+- Tritone | 트리톤 | P3 Color Treatment
+- Limited Palette | 제한 팔레트 | P3 Color Treatment
+- Full Color | 풀 컬러 | P3 Color Treatment
+- Halftone | 하프톤 처리 | P3 Color Treatment
+- Gradient Map | 그라디언트 맵 | P3 Color Treatment
+- Desaturated | 디새추레이티드 | P3 Color Treatment
+- Inverted/Negative | 반전/네거티브 | P3 Color Treatment
+- Spot Color | 별색 강조 | P3 Color Treatment
+- Color Grading | 컬러 그레이딩 | P3 Color Treatment
+- Pastel | 파스텔 | P3 Color Treatment
+- Neon/Vivid | 네온/비비드 | P3 Color Treatment
+- Earth Tone | 어스 톤 | P3 Color Treatment
+- Muted | 뮤티드 | P3 Color Treatment
+- High Contrast | 고대비 | P3 Color Treatment
+- Sepia/Warm Cast | 세피아/웜 캐스트 | P3 Color Treatment
+- Paper Grain | 종이 그레인 | P3 Texture & Surface
+- Archival Paper Texture | 아카이브 종이 질감 | P3 Texture & Surface
+- Blueprint Paper Texture | 블루프린트 종이 질감 | P3 Texture & Surface
+- Newsprint Texture | 신문지 질감 | P3 Texture & Surface
+- Risograph Grain | 리소그래프 그레인 | P3 Texture & Surface
+- Screenprint Texture | 실크스크린 질감 | P3 Texture & Surface
+- Halftone Texture | 하프톤 질감 | P3 Texture & Surface
+- Noise Texture | 노이즈 텍스처 | P3 Texture & Surface
+- Film Grain | 필름 그레인 | P3 Texture & Surface
+- Digital Noise | 디지털 노이즈 | P3 Texture & Surface
+- Grain Gradient | 그레인 그라디언트 | P3 Texture & Surface
+- Distressed/Grunge | 디스트레스드/그런지 | P3 Texture & Surface
+- Ink Bleed | 잉크 번짐 | P3 Texture & Surface
+- Ink Smudge | 잉크 얼룩 | P3 Texture & Surface
+- Embossed Surface | 엠보싱 표면 | P3 Texture & Surface
+- Debossed Surface | 디보싱 표면 | P3 Texture & Surface
+- Matte Paper | 매트 종이 | P3 Texture & Surface
+- Glossy Surface | 글로시 표면 | P3 Texture & Surface
+- Misregistration | 미스레지스트레이션 | P3 Texture & Surface
+- Brushed Metal | 브러시드 메탈 | P3 Texture & Surface
+- Acrylic Surface | 아크릴 표면 | P3 Texture & Surface
+- Marble Texture | 대리석 질감 | P3 Texture & Surface
+- Concrete Texture | 콘크리트 질감 | P3 Texture & Surface
+- Fabric Texture | 패브릭 질감 | P3 Texture & Surface
+- Holographic Foil | 홀로그래픽 포일 | P3 Texture & Surface
+- Pearlescent Surface | 진주광 표면 | P3 Texture & Surface
+- Halftone Pattern | 하프톤 패턴 | P3 Pattern & Ornament
+- Dot Pattern | 도트 패턴 | P3 Pattern & Ornament
+- Line Pattern | 라인 패턴 | P3 Pattern & Ornament
+- Checker Pattern | 체커 패턴 | P3 Pattern & Ornament
+- Grid Pattern | 그리드 패턴 | P3 Pattern & Ornament
+- Blueprint Grid Pattern | 블루프린트 그리드 패턴 | P3 Pattern & Ornament
+- Wave Pattern | 웨이브 패턴 | P3 Pattern & Ornament
+- Topographic Pattern | 지형도 패턴 | P3 Pattern & Ornament
+- Hatch Pattern | 해치 패턴 | P3 Pattern & Ornament
+- Circuit Pattern | 회로 패턴 | P3 Pattern & Ornament
+- Pixel Pattern | 픽셀 패턴 | P3 Pattern & Ornament
+- Guilloche Pattern | 기요셰 패턴 | P3 Pattern & Ornament
+- Moiré Pattern | 무아레 패턴 | P3 Pattern & Ornament
+- Ornamental Border | 장식 테두리 | P3 Pattern & Ornament
+- Corner Ornament | 코너 장식 | P3 Pattern & Ornament
+- Divider Ornament | 디바이더 장식 | P3 Pattern & Ornament
+- Glow | 글로우 | P3 Optical Effect
+- Bloom | 블룸 | P3 Optical Effect
+- Blur | 블러 | P3 Optical Effect
+- Lens Flare | 렌즈 플레어 | P3 Optical Effect
+- Chromatic Aberration | 색수차 | P3 Optical Effect
+- RGB Split | RGB 분리 | P3 Optical Effect
+- Scanline | 스캔라인 | P3 Optical Effect
+- Glitch | 글리치 | P3 Optical Effect
+- Liquid Distortion | 리퀴드 왜곡 | P3 Optical Effect
+- Noise Displacement | 노이즈 디스플레이스먼트 | P3 Optical Effect
+- Refraction | 굴절 | P3 Optical Effect
+- Caustics | 카스틱스 | P3 Optical Effect
+- Realistic | 사실적 | P3 Subject Treatment
+- Stylized | 양식화 | P3 Subject Treatment
+- Simplified | 단순화 | P3 Subject Treatment
+- Geometric/Abstract | 기하/추상 | P3 Subject Treatment
+- Silhouette | 실루엣 | P3 Subject Treatment
+- Outline/Stroke-only | 외곽선만 | P3 Subject Treatment
+- Detailed | 정교한/장식적 | P3 Subject Treatment
+- Chibi | 치비/SD | P3 Subject Treatment
+- Soft Light | 소프트 라이트 | P3 Mood & Atmosphere
+- Hard Light | 하드 라이트 | P3 Mood & Atmosphere
+- Backlit/Rim Light | 백라이트/림 라이트 | P3 Mood & Atmosphere
+- Golden Hour | 골든아워 | P3 Mood & Atmosphere
+- Blue Hour | 블루아워 | P3 Mood & Atmosphere
+- Neon Glow | 네온 글로우 | P3 Mood & Atmosphere
+- Foggy/Hazy | 안개/연무 | P3 Mood & Atmosphere
+- Crisp/Clean | 크리스프/클린 | P3 Mood & Atmosphere
+- Bokeh | 보케 | P3 Mood & Atmosphere
+- Cottagecore | 코티지코어 | P3 Mood & Atmosphere
+- Dark Academia | 다크 아카데미아 | P3 Mood & Atmosphere
+- Liminal Space | 리미널 스페이스 | P3 Mood & Atmosphere
+- Solarpunk | 솔라펑크 | P3 Mood & Atmosphere

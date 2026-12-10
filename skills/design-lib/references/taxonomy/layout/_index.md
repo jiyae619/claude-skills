@@ -1,0 +1,150 @@
+# Layout Taxonomy index (147 keywords)
+name | Korean alias | part and category. Open the matching P-file for the full record.
+
+- Manuscript Grid | 원고 그리드 | P1 Grid Systems
+- Column Grid | 컬럼 그리드 | P1 Grid Systems
+- Modular Grid | 모듈러 그리드 | P1 Grid Systems
+- Hierarchical Grid | 위계 그리드 | P1 Grid Systems
+- Baseline Grid | 베이스라인 그리드 | P1 Grid Systems
+- Compound Grid | 복합 그리드 | P1 Grid Systems
+- 12-Column System | 12컬럼 시스템 | P1 Grid Systems
+- Swiss / International Grid | 스위스 그리드 | P1 Grid Systems
+- Rule of Thirds | 삼분할 | P1 Proportion & Balance
+- Golden Ratio | 황금비 | P1 Proportion & Balance
+- Modular Scale | 모듈러 스케일 | P1 Proportion & Balance
+- Symmetric Balance | 대칭 균형 | P1 Proportion & Balance
+- Asymmetric Balance | 비대칭 균형 | P1 Proportion & Balance
+- Optical Balance | 시각적 균형 | P1 Proportion & Balance
+- Van de Graaf Canon | 반더그라프 캐논 | P1 Proportion & Balance
+- Aspect-ratio Discipline | 비율 규율 | P1 Proportion & Balance
+- Scale Contrast | 크기 대비 | P1 Visual Hierarchy
+- Weight Contrast | 굵기 대비 | P1 Visual Hierarchy
+- Spatial Grouping | 공간 그룹핑 | P1 Visual Hierarchy
+- Figure-Ground | 형상-배경 | P1 Visual Hierarchy
+- Focal Point | 초점 | P1 Visual Hierarchy
+- Z-axis Layering | 레이어드(깊이) | P1 Visual Hierarchy
+- Macro/Micro Whitespace | 거시·미시 여백 | P1 Space, Whitespace & Rhythm
+- Margin & Gutter | 마진·거터 | P1 Space, Whitespace & Rhythm
+- Negative Space | 네거티브 스페이스 | P1 Space, Whitespace & Rhythm
+- Vertical Rhythm | 수직 리듬 | P1 Space, Whitespace & Rhythm
+- Density (Compact/Airy) | 밀도 | P1 Space, Whitespace & Rhythm
+- Padding Scale | 패딩 스케일 | P1 Space, Whitespace & Rhythm
+- Fluid Layout | 유동형 | P1 Space Model & Stability
+- Fixed Layout | 고정형 | P1 Space Model & Stability
+- Hybrid Layout | 혼합형 | P1 Space Model & Stability
+- Space Saturation | 공간 포화 | P1 Space Model & Stability
+- Region Sizing Policy | 영역 정책 | P1 Space Model & Stability
+- Balanced Fill | 균형 충전 | P1 Space Model & Stability
+- Overflow Containment | 오버플로 제어 | P1 Space Model & Stability
+- Intrinsic Sizing | 내재 크기 | P1 Space Model & Stability
+- CLS Prevention | 레이아웃 시프트 방지 | P1 Space Model & Stability
+- Stacking Discipline | 스태킹 규율 | P1 Space Model & Stability
+- F-Pattern | F패턴 | P2 Reading Paths
+- Z-Pattern | Z패턴 | P2 Reading Paths
+- Layer-Cake Pattern | 레이어케이크 | P2 Reading Paths
+- Gutenberg Diagram | 구텐베르크 다이어그램 | P2 Reading Paths
+- Spotted Pattern | 스팟형 | P2 Reading Paths
+- Commitment / Zigzag | 지그재그 | P2 Reading Paths
+- Dominant Entry Point | 지배적 진입점 | P2 Entry Points & Emphasis
+- Visual Anchor | 시각 앵커 | P2 Entry Points & Emphasis
+- Scan Stoppers | 스캔 정지점 | P2 Entry Points & Emphasis
+- Above-the-fold Priority | 첫 화면 우선순위 | P2 Entry Points & Emphasis
+- Progressive Disclosure Layout | 점진적 공개 배치 | P2 Entry Points & Emphasis
+- Hero-Centric Landing | 히어로 중심 랜딩 | P3 Landing & Marketing
+- Long-form Sales Page | 롱폼 세일즈 | P3 Landing & Marketing
+- Sectioned Stack | 섹션 스택 | P3 Landing & Marketing
+- Pricing Page | 가격 페이지 | P3 Landing & Marketing
+- Coming-soon / Teaser | 티저 | P3 Landing & Marketing
+- Magazine Layout | 매거진 레이아웃 | P3 Content & Editorial
+- Article / Long-read | 아티클·롱리드 | P3 Content & Editorial
+- Two-column Editorial | 2단 에디토리얼 | P3 Content & Editorial
+- Sidebar + Content | 사이드바+본문 | P3 Content & Editorial
+- Documentation Layout | 문서형 | P3 Content & Editorial
+- Full-Bleed Content | 풀블리드 콘텐츠 | P3 Content & Editorial
+- Holy Grail Layout | 홀리그레일 | P3 App & Dashboard
+- Sidebar Nav Shell | 사이드바 셸 | P3 App & Dashboard
+- Dashboard / Analytics Grid | 대시보드 그리드 | P3 App & Dashboard
+- Split-view (Master-Detail) | 마스터-디테일 | P3 App & Dashboard
+- Supporting Pane | 서포팅 페인 | P3 App & Dashboard
+- Kanban / Board | 칸반 보드 | P3 App & Dashboard
+- Inbox Layout | 인박스형 | P3 App & Dashboard
+- Infinite Canvas | 인피니트 캔버스 | P3 App & Dashboard
+- Editor Workspace | 편집 작업면 | P3 App & Dashboard
+- Single-column Feed | 단일 컬럼 피드 | P3 Feed & Gallery
+- Card Grid | 카드 그리드 | P3 Feed & Gallery
+- Masonry Gallery | 메이슨리 갤러리 | P3 Feed & Gallery
+- Justified Gallery | 저스티파이드 갤러리 | P3 Feed & Gallery
+- Mosaic / Tile | 모자이크 타일 | P3 Feed & Gallery
+- Centered Form | 중앙 정렬 폼 | P3 Auth & Utility
+- Split-screen Auth | 분할 인증 | P3 Auth & Utility
+- Empty / Error Page | 빈·오류 페이지 | P3 Auth & Utility
+- Centered Hero | 중앙 히어로 | P4 Hero Composition
+- Split Hero (Text/Visual) | 분할 히어로 | P4 Hero Composition
+- Full-bleed Hero | 풀블리드 히어로 | P4 Hero Composition
+- Overlay Hero | 오버레이 히어로 | P4 Hero Composition
+- Video / Animated Hero | 영상 히어로 | P4 Hero Composition
+- Split-screen | 스플릿 스크린 | P4 Split & Juxtaposition
+- 50-50 Block | 50-50 블록 | P4 Split & Juxtaposition
+- Alternating (Zig-zag) Rows | 교차 행 | P4 Split & Juxtaposition
+- Asymmetric Two-up | 비대칭 2분할 | P4 Split & Juxtaposition
+- Bento Grid | 벤토 그리드 | P4 Modular Arrangement
+- Uniform Card Grid | 균일 카드 그리드 | P4 Modular Arrangement
+- Masonry | 메이슨리 | P4 Modular Arrangement
+- Mosaic | 모자이크 | P4 Modular Arrangement
+- Stacked Cards | 스택 카드 | P4 Modular Arrangement
+- Tile Cluster | 타일 클러스터 | P4 Modular Arrangement
+- Feature Grid | 피처 그리드 | P4 Feature & CTA Blocks
+- Comparison Table | 비교 표 | P4 Feature & CTA Blocks
+- Testimonial Wall | 후기 월 | P4 Feature & CTA Blocks
+- Stat / Metric Band | 지표 밴드 | P4 Feature & CTA Blocks
+- CTA Banner | CTA 배너 | P4 Feature & CTA Blocks
+- Logo Cloud | 로고 클라우드 | P4 Feature & CTA Blocks
+- Single-Page Scroll | 원페이지 스크롤 | P5 Scroll-driven
+- Scrollytelling | 스크롤리텔링 | P5 Scroll-driven
+- Scroll-triggered Reveal | 스크롤 리빌 | P5 Scroll-driven
+- Parallax | 패럴럭스 | P5 Scroll-driven
+- Horizontal Scroll | 가로 스크롤 | P5 Scroll-driven
+- Scroll Snap Sections | 스크롤 스냅 | P5 Scroll-driven
+- Multi-directional Scroll | 멀티 디렉셔널 스크롤 | P5 Scroll-driven
+- Narrative Scroll | 내러티브 스크롤 | P5 Scroll-driven
+- Sticky Header/Sidebar | 스티키 헤더·사이드바 | P5 Sticky & Stacking
+- Pinned Section | 핀드 섹션 | P5 Sticky & Stacking
+- Sticky Stacking Cards | 스티키 스택 카드 | P5 Sticky & Stacking
+- Sticky Scroll Reveal | 스티키 스크롤 리빌 | P5 Sticky & Stacking
+- Mobile-first Stack | 모바일 우선 스택 | P5 Responsive Transformation
+- Reflow / Reorder | 리플로우 | P5 Responsive Transformation
+- Off-canvas Panel | 오프캔버스 | P5 Responsive Transformation
+- Priority+ Navigation | 프라이오리티+ | P5 Responsive Transformation
+- Fluid (clamp) Layout | 플루이드 레이아웃 | P5 Responsive Transformation
+- CSS Subgrid (enabler) | CSS 서브그리드 | P5 Implementation Enablers (CSS)
+- Container Queries (enabler) | 컨테이너 쿼리 | P5 Implementation Enablers (CSS)
+- Native CSS Masonry (enabler) | 네이티브 메이슨리 | P5 Implementation Enablers (CSS)
+- :has() Conditional (enabler) | :has() 조건부 | P5 Implementation Enablers (CSS)
+- Aspect-ratio Grid | 비율 그리드 | P5 Implementation Enablers (CSS)
+- Style Queries (enabler) | 스타일 쿼리 | P5 Implementation Enablers (CSS)
+- Broken Grid | 브로큰 그리드 | P6 Grid-breaking
+- Deconstructed Grid | 해체 그리드 | P6 Grid-breaking
+- Collage Layout | 콜라주 | P6 Grid-breaking
+- Overlap / Off-grid | 오버랩 | P6 Grid-breaking
+- Asymmetric Layout | 비대칭 레이아웃 | P6 Grid-breaking
+- Diagonal / Skewed Sections | 사선 섹션 | P6 Grid-breaking
+- Semantic Boundaries | 의미 경계 | P6 Region Composition & Boundary Logic
+- Panel Segmentation | 패널 분할 | P6 Region Composition & Boundary Logic
+- Overlay Regions | 오버레이 영역 | P6 Region Composition & Boundary Logic
+- Media-dominant Regions | 미디어 중심 영역 | P6 Region Composition & Boundary Logic
+- Seamless Surface Continuity | 무경계 연속면 | P6 Container & Grid Pairing Styles
+- Single-axis Rule Separation | 단일축 괘선 구획 | P6 Container & Grid Pairing Styles
+- Parallel Rule Hierarchy | 병렬 괘선 위계 | P6 Container & Grid Pairing Styles
+- Outlined Containers | 윤곽 컨테이너 | P6 Container & Grid Pairing Styles
+- Exposed Grid Framing | 노출 그리드 프레임 | P6 Container & Grid Pairing Styles
+- Partial Boundary Rhythm | 부분 경계 리듬 | P6 Container & Grid Pairing Styles
+- Tonal Surface Separation | 톤 차이 표면 분리 | P6 Container & Grid Pairing Styles
+- Shadow-elevated Surfaces | 그림자 부유면 | P6 Container & Grid Pairing Styles
+- Textured Substrate | 질감 바탕면 | P6 Container & Grid Pairing Styles
+- Media-backed Surfaces | 미디어 배경면 | P6 Container & Grid Pairing Styles
+- Contrast Scrim | 대비 스크림 | P6 Container & Grid Pairing Styles
+- Translucent Backdrop Surfaces | 반투명 배경 투과면 | P6 Container & Grid Pairing Styles
+- Masked Surface | 마스크 표면 | P6 Container & Grid Pairing Styles
+- Chromatic Field Substrate | 색면 바탕 | P6 Container & Grid Pairing Styles
+- Unframed Media Surfaces | 비프레임 미디어 면 | P6 Container & Grid Pairing Styles
+- Inset Canvas Frame | 인셋 캔버스 프레임 | P6 Container & Grid Pairing Styles

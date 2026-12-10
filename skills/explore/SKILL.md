@@ -10,13 +10,15 @@ You are in **diverging** mode. The user wants to see possibilities, not commit y
 
 ## Position in the design suite
 
-`explore` is the front of the flow: **explore** → design → pinpoint → review. Each direction you propose must be bold and intentional and must avoid the AI-slop defaults listed in `../design-lib.md` §Principles. After the user picks a direction, hand off to **design** for the build, or **pinpoint** for surgical iteration.
+`explore` is the front of the flow: **explore** → design → pinpoint → review. Each direction you propose must be bold and intentional and must avoid the AI-slop defaults in the registry (`../design-lib/references/slop/gate.md`). After the user picks a direction, hand off to **design** for the build, or **pinpoint** for surgical iteration.
 
 ## Required reading
 
-Before generating directions, Read `../design-lib.md` for principles, color, typography, motion, and iconography baselines. Pull the §Iconography mapping when recommending icon libraries per direction.
+Before generating directions, Read `../design-lib/core.md` for principles, color, typography, motion, and iconography baselines, and the project's `DESIGN.md` if it exists. Pull the §Iconography mapping when recommending icon libraries per direction.
 
-If the project includes AI features, also Read `../design-lib.md` §AI Interactions — directions should account for how the AI shows up (suggestion patterns, confidence display, streaming output, etc.), not just visuals.
+If the project includes AI features, also Read `../design-lib/core.md` §AI Interactions — directions should account for how the AI shows up (suggestion patterns, confidence display, streaming output, etc.), not just visuals.
+
+Explore-only catalogs live in `../design-lib/references/explore/`: 33 design movements (`movements-index.md` then the stream file), 77 inspiration sites (`references.pt*.md`) and 68 designers (`designers.pt*.md`). Name directions after a real movement or designer from these, and cite a specific site. For vocabulary (layout archetypes, type roles, color strategies), open an `_index.md` under `../design-lib/references/taxonomy/`. Run each direction through the slop gate before presenting it.
 
 For deeper craft on motion personality or specific techniques, Read `../emil-design-eng/SKILL.md`. For AI patterns beyond the synthesis, browse the [AI Interaction Atlas](https://ai-interaction.com/atlas).
 
@@ -33,7 +35,7 @@ For deeper craft on motion personality or specific techniques, Read `../emil-des
    - Vibe in one sentence
 3. **Name each direction** evocatively — "Quiet Confidence", "Clinical Precision", "Warm Craft" — not generic labels like "Option A".
 4. **Show, don't just tell** — write actual CSS/HTML snippets so the user sees the differences.
-5. **Iconography is a first-class lever.** For each direction, recommend a library from `design-lib.md` §Iconography.
+5. **Iconography is a first-class lever.** For each direction, recommend a library from `../design-lib/core.md` §Iconography.
 6. **No commits.** Present options. The user picks; we move to `design` or `pinpoint`.
 
 ## Inspiration sources
@@ -46,7 +48,7 @@ If the user hasn't shared a reference and is starting cold, suggest browsing one
 - [SiteInspire](https://www.siteinspire.com) — categorized by industry/style
 - [Land-book](https://land-book.com) — landing-page focused
 
-Once the user shares a specific URL from one of these (or anywhere else), follow rule 2 — render with Playwright, screenshot, Read the image, then analyze. When you propose a direction cold, cite a specific page so the user can see what you're matching to. Full list lives in `../design-lib.md` under "Inspiration sources."
+Once the user shares a specific URL from one of these (or anywhere else), follow rule 2 — render with Playwright, screenshot, Read the image, then analyze. When you propose a direction cold, cite a specific page so the user can see what you're matching to. Full list lives in `../design-lib/references/explore/references.pt1.md` and `.pt2.md`.
 
 ## Reference analysis format
 

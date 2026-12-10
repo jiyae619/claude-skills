@@ -1,0 +1,105 @@
+# Generative Image Taxonomy index (102 keywords)
+name | Korean alias | part and category. Open the matching P-file for the full record.
+
+- 24mm Wide | 24mm 광각 | P1 Focal Length & Perspective
+- 35mm | 35mm 준광각 | P1 Focal Length & Perspective
+- 50mm Normal | 50mm 표준 | P1 Focal Length & Perspective
+- 85mm Short Telephoto | 85mm 준망원 | P1 Focal Length & Perspective
+- 135mm Telephoto | 135mm 망원 | P1 Focal Length & Perspective
+- Shallow DoF | 얕은 심도 | P1 Aperture & Depth of Field
+- Deep DoF | 깊은 심도 | P1 Aperture & Depth of Field
+- Bokeh | 보케 | P1 Aperture & Depth of Field
+- Hyperfocal | 하이퍼포컬 | P1 Aperture & Depth of Field
+- Full Frame | 풀프레임 | P1 Format & Special Optics
+- Medium Format | 미디엄 포맷 | P1 Format & Special Optics
+- Crop Equivalence | 크롭 등가 | P1 Format & Special Optics
+- Anamorphic | 아나모픽 | P1 Format & Special Optics
+- Macro / Tilt-Shift | 매크로·틸트시프트 | P1 Format & Special Optics
+- Rembrandt | 렘브란트 | P2 Portrait Lighting Setups
+- Loop | 루프 | P2 Portrait Lighting Setups
+- Split | 스플릿 | P2 Portrait Lighting Setups
+- Butterfly / Paramount | 버터플라이·파라마운트 | P2 Portrait Lighting Setups
+- Rim / Backlight | 림·백라이트 | P2 Portrait Lighting Setups
+- High-key | 하이키 | P2 Key & Contrast
+- Low-key | 로키 | P2 Key & Contrast
+- Soft Light | 소프트 라이트 | P2 Light Quality & Direction
+- Hard Light | 하드 라이트 | P2 Light Quality & Direction
+- Side Light | 측광 | P2 Light Quality & Direction
+- Backlight / Translucency | 백라이트·투과 | P2 Light Quality & Direction
+- Tungsten 3200K | 텅스텐 3200K | P2 Color Temperature & Time of Day
+- Daylight 5600K | 데이라이트 5600K | P2 Color Temperature & Time of Day
+- Golden Hour | 골든아워 | P2 Color Temperature & Time of Day
+- Blue Hour | 블루아워 | P2 Color Temperature & Time of Day
+- Overcast / Shade | 흐린 날·그늘 | P2 Color Temperature & Time of Day
+- Extreme Wide / Long | 익스트림 와이드 | P3 Shot Size
+- Wide / Long / Full | 와이드·풀샷 | P3 Shot Size
+- Medium Long / American | 미디엄 롱·아메리칸 | P3 Shot Size
+- Medium Shot | 미디엄 샷 | P3 Shot Size
+- Medium Close-Up | 미디엄 클로즈업 | P3 Shot Size
+- Close-Up | 클로즈업 | P3 Shot Size
+- Extreme Close-Up | 익스트림 클로즈업 | P3 Shot Size
+- Eye-level | 아이레벨 | P3 Camera Angle
+- Low Angle | 로우 앵글 | P3 Camera Angle
+- High Angle | 하이 앵글 | P3 Camera Angle
+- Overhead / Bird's Eye | 오버헤드·버즈아이 | P3 Camera Angle
+- Dutch / Canted | 더치·캔티드 | P3 Camera Angle
+- Over-the-Shoulder | 오버더숄더 | P3 Camera Angle
+- Rule of Thirds | 삼분할 | P3 Composition Rules
+- Off-center / Looking Room | 오프센터·룩킹룸 | P3 Composition Rules
+- Leading Lines | 리딩 라인 | P3 Composition Rules
+- Negative Space | 네거티브 스페이스 | P3 Composition Rules
+- 1:1 Square | 1:1 정방 | P3 Aspect Ratio
+- 4:5 Portrait | 4:5 세로 | P3 Aspect Ratio
+- 3:2 | 3:2 | P3 Aspect Ratio
+- 16:9 | 16:9 | P3 Aspect Ratio
+- 1.85:1 Spherical | 1.85:1 구면 | P3 Aspect Ratio
+- 2.39:1 Anamorphic | 2.39:1 아나모픽 | P3 Aspect Ratio
+- Cinestill 800T | 시네스틸 800T | P4 Film Stock Signatures
+- Kodak Portra 400 | 코닥 포트라 400 | P4 Film Stock Signatures
+- Kodak Ektar 100 | 코닥 엑타 100 | P4 Film Stock Signatures
+- Fuji Pro 400H | 후지 프로 400H | P4 Film Stock Signatures
+- Bleach Bypass | 블리치 바이패스 | P4 Grading Looks
+- Teal-Orange | 틸-오렌지 | P4 Grading Looks
+- Day-for-Night | 데이포나이트 | P4 Grading Looks
+- ASC CDL | ASC CDL | P4 Color Standards & Control
+- ACES | ACES | P4 Color Standards & Control
+- LUT | LUT | P4 Color Standards & Control
+- Editorial | 에디토리얼 | P5 Photographic Register
+- Commercial / Advertising | 커머셜·광고 | P5 Photographic Register
+- E-commerce / Catalog | 이커머스·카탈로그 | P5 Photographic Register
+- Lookbook | 룩북 | P5 Photographic Register
+- Lifestyle / In-use | 라이프스타일 | P5 Photographic Register
+- Film Noir | 필름 누아르 | P5 Mood & Genre Looks
+- Filmic / Vintage | 필믹·빈티지 | P5 Mood & Genre Looks
+- High-key Clean | 하이키 클린 | P5 Mood & Genre Looks
+- Minimalist | 미니멀리스트 | P5 Mood & Genre Looks
+- Packshot | 팩샷 | P6 Product Conventions
+- Environmental | 인바이런멘탈 | P6 Product Conventions
+- In-use / Lifestyle | 사용 컷 | P6 Product Conventions
+- Reflection Management | 반사 관리 | P6 Product Lighting Physics
+- Family of Angles | 패밀리 오브 앵글 | P6 Product Lighting Physics
+- Dark-field (Glass) | 다크필드(유리) | P6 Product Lighting Physics
+- Metal / Glossy Control | 금속·광택 제어 | P6 Product Lighting Physics
+- Jewelry Setup | 주얼리 셋업 | P6 Product Lighting Physics
+- Gradient Background | 그라데이션 배경 | P6 Product Lighting Physics
+- Knolling | 놀링 | P6 Product Composition
+- Flat Lay | 플랫레이 | P6 Product Composition
+- Levitation / Floating | 레비테이션·부유 | P6 Product Composition
+- Food 45-degree | 푸드 45도 | P6 Food Photography
+- Food Overhead | 푸드 오버헤드 | P6 Food Photography
+- Food Eye-level | 푸드 아이레벨 | P6 Food Photography
+- Moody / Dark Food | 무디·다크 푸드 | P6 Food Photography
+- Bright / Airy Food | 브라이트·에어리 푸드 | P6 Food Photography
+- Beauty Dish | 뷰티 디시 | P6 Beauty Lighting
+- Softbox / Clamshell | 소프트박스·클램셸 | P6 Beauty Lighting
+- Nano Banana (Gemini) | 나노 바나나 | P7 Backend Profiles
+- GPT-image (OpenAI) | GPT-image | P7 Backend Profiles
+- fal.ai (FLUX/Recraft/Ideogram/SeeDream) | fal.ai 호스팅 | P7 Backend Profiles
+- Midjourney | 미드저니 | P7 Backend Profiles
+- Scene Narrative over Keywords | 장면 내러티브 | P8 Decoding Discipline
+- No Praise Tokens | 칭찬어 금지 | P8 Decoding Discipline
+- Concrete Visual Facts | 구체 시각 사실 | P8 Decoding Discipline
+- Front-load Subject | 주제 front-load | P8 Decoding Discipline
+- Positive over Negative | 긍정 서술 | P8 Decoding Discipline
+- One Change, Iterate | 단일 변경 반복 | P8 Decoding Discipline
+- Reference Image Lever | 레퍼런스 레버 | P8 Decoding Discipline

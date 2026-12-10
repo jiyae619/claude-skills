@@ -1,0 +1,212 @@
+# Design Taxonomy index (209 keywords)
+name | Korean alias | part and category. Open the matching P-file for the full record.
+
+- Heading | P1 Typography
+- Paragraph | P1 Typography
+- Label | P1 Typography
+- Link | P1 Typography
+- Caption | P1 Typography
+- Blockquote | P1 Typography
+- Code | P1 Typography
+- Kbd | P1 Typography
+- List | P1 Typography
+- Box | P1 Container
+- Separator / Divider | P1 Container
+- Collapse / Accordion | P1 Container
+- ScrollArea | P1 Container
+- AspectRatio | P1 Container
+- Space | P1 Container
+- BaseCard | P1 Card
+- ElevatedCard | P1 Card
+- OutlinedCard | P1 Card
+- FilledCard | P1 Card
+- MediaCard | P1 Card
+- ActionCard | P1 Card
+- BentoCard | P1 Card
+- TallCard | P1 Card
+- StackedCard | P1 Card
+- SwipeableCard | P1 Card
+- ExpandingCard | P1 Card
+- FramelessCard | P1 Card
+- SplitCard | P1 Card
+- Image | P1 Media
+- Avatar | P1 Media
+- Carousel | P1 Media
+- Gallery | P1 Media
+- Lightbox | P1 Media
+- QRCode | P1 Media
+- VideoBackground | P1 Media
+- 3DObjectEmbed | P1 Media
+- Table | P1 Data Display
+- DataTable | P1 Data Display
+- List | P1 Data Display
+- Tree | P1 Data Display
+- Timeline | P1 Data Display
+- Statistic | P1 Data Display
+- Descriptions | P1 Data Display
+- Badge | P1 Data Display
+- Tag | P1 Data Display
+- Progress | P1 Data Display
+- Calendar | P1 Data Display
+- Empty | P1 Data Display
+- Skeleton | P1 Data Display
+- Tabs | P1 In-page Navigation
+- Anchor | P1 In-page Navigation
+- Steps | P1 In-page Navigation
+- Pagination | P1 In-page Navigation
+- Breadcrumb | P1 In-page Navigation
+- SegmentedControl | P1 In-page Navigation
+- Button | P1 Input & Control
+- IconButton | P1 Input & Control
+- FAB | P1 Input & Control
+- Input | P1 Input & Control
+- Textarea | P1 Input & Control
+- Select | P1 Input & Control
+- Combobox | P1 Input & Control
+- Checkbox | P1 Input & Control
+- Radio | P1 Input & Control
+- Switch | P1 Input & Control
+- Slider | P1 Input & Control
+- DatePicker | P1 Input & Control
+- TimePicker | P1 Input & Control
+- ColorPicker | P1 Input & Control
+- Upload | P1 Input & Control
+- InputOTP | P1 Input & Control
+- InputNumber | P1 Input & Control
+- Rate | P1 Input & Control
+- Transfer | P1 Input & Control
+- Cascader | P1 Input & Control
+- Mentions | P1 Input & Control
+- AutoComplete | P1 Input & Control
+- Form | P1 Input & Control
+- Chip | P1 Input & Control
+- Grid | P1 Layout
+- Flex | P1 Layout
+- Layout | P1 Layout
+- Resizable | P1 Layout
+- Splitter | P1 Layout
+- Masonry | P1 Layout
+- Affix | P1 Layout
+- BentoGrid | P1 Layout
+- BrokenGrid | P1 Layout
+- OffsetLayout | P1 Layout
+- OverlappingStack | P1 Layout
+- DiagonalGrid | P1 Layout
+- CollageLayout | P1 Layout
+- SplitScreen | P1 Layout
+- FullBleed | P1 Layout
+- Modal / Dialog | P1 Overlay & Feedback
+- AlertDialog | P1 Overlay & Feedback
+- Drawer | P1 Overlay & Feedback
+- Sheet | P1 Overlay & Feedback
+- Popover | P1 Overlay & Feedback
+- Tooltip | P1 Overlay & Feedback
+- HoverCard | P1 Overlay & Feedback
+- Toast | P1 Overlay & Feedback
+- Snackbar | P1 Overlay & Feedback
+- Alert | P1 Overlay & Feedback
+- Message | P1 Overlay & Feedback
+- Notification | P1 Overlay & Feedback
+- Popconfirm | P1 Overlay & Feedback
+- Spin / Spinner | P1 Overlay & Feedback
+- Result | P1 Overlay & Feedback
+- Tour | P1 Overlay & Feedback
+- Watermark | P1 Overlay & Feedback
+- NavigationMenu | P1 Navigation (Global)
+- Menubar | P1 Navigation (Global)
+- Sidebar | P1 Navigation (Global)
+- Menu | P1 Navigation (Global)
+- NavigationBar | P1 Navigation (Global)
+- NavigationRail | P1 Navigation (Global)
+- NavigationDrawer | P1 Navigation (Global)
+- TopAppBar | P1 Navigation (Global)
+- BottomAppBar | P1 Navigation (Global)
+- DropdownMenu | P1 Navigation (Global)
+- ContextMenu | P1 Navigation (Global)
+- Command | P1 Navigation (Global)
+- CharacterStagger | P2 KineticTypography
+- TextScramble | P2 KineticTypography
+- Typewriter | P2 KineticTypography
+- BlurInReveal | P2 KineticTypography
+- LettersPullUp | P2 KineticTypography
+- GlitchText | P2 KineticTypography
+- FlipWords | P2 KineticTypography
+- AnimatedGradientText | P2 KineticTypography
+- Parallax | P2 Scroll
+- ScrollReveal | P2 Scroll
+- ScrollScrubbing | P2 Scroll
+- ImageSequence | P2 Scroll
+- SmoothScroll | P2 Scroll
+- ScrollProgress | P2 Scroll
+- ScrollSnap | P2 Scroll
+- Scroll3DEffect | P2 Scroll
+- StickyStacking | P2 ContentTransition
+- HorizontalScroll | P2 ContentTransition
+- PinnedContentSwap | P2 ContentTransition
+- SectionWipe | P2 ContentTransition
+- ViewTransition | P2 ContentTransition
+- ZoomTransition | P2 ContentTransition
+- BlockRevealWipe | P2 ContentTransition
+- FadeTransition | P2 Motion
+- LayoutAnimation | P2 Motion
+- StaggeredReveal | P2 Motion
+- AnimatePresence | P2 Motion
+- SharedLayoutAnimation | P2 Motion
+- FLIPGridAnimation | P2 Motion
+- SpringPhysics | P2 Motion
+- Marquee | P2 Motion
+- SVGMorphing | P2 Motion
+- LottieAnimation | P2 Motion
+- AuroraBackground | P2 DynamicColor
+- CursorReactiveGradient | P2 DynamicColor
+- AnimatedTextGradient | P2 DynamicColor
+- GrainyGradient | P2 DynamicColor
+- DarkModeTransition | P2 DynamicColor
+- Spotlight | P2 DynamicColor
+- MeshGradient | P2 DynamicColor
+- AmbientBackground | P2 DynamicColor
+- Flat Design | P3
+- Material Design | P3
+- HIG (Apple Style) | P3
+- Glassmorphism | P3
+- Neumorphism | P3
+- Claymorphism | P3
+- Neubrutalism | P3
+- Swiss / Editorial | P3
+- Bento Grid | P4 Grid Systems
+- Card Grid | P4 Grid Systems
+- Masonry | P4 Grid Systems
+- 12-Column | P4 Grid Systems
+- Broken Grid | P4 Grid Systems
+- Hero + scroll | P4 Page layout patterns
+- Split Screen | P4 Page layout patterns
+- Asymmetric Split | P4 Page layout patterns
+- Z-Pattern | P4 Page layout patterns
+- F-Pattern | P4 Page layout patterns
+- Full-Bleed | P4 Page layout patterns
+- Single Column | P4 Page layout patterns
+- Oversized Display | P4 Typography
+- Variable Fonts | P4 Typography
+- High-Contrast Serif | P4 Typography
+- Neo-Grotesque Sans | P4 Typography
+- Kinetic Typography | P4 Typography
+- Anti-AI Humantouch Type | P4 Typography
+- Fluid Typography (clamp) | P4 Typography
+- CSS text-wrap: balance | P4 Typography
+- CSS text-wrap: pretty | P4 Typography
+- AI Font Search | P4 Typography
+- COLRv1 Color Fonts | P4 Typography
+- Exaggerated Hierarchy | P4 Typography
+- 60% Dominant | P4 Color strategy
+- 30% Secondary | P4 Color strategy
+- 10% Accent | P4 Color strategy
+- Monochromatic | P4 Color strategy
+- Analogous | P4 Color strategy
+- Complementary | P4 Color strategy
+- Split-Complementary | P4 Color strategy
+- SaaS landing | P4 Combination recipes
+- Creative agency | P4 Combination recipes
+- E-commerce | P4 Combination recipes
+- Tech blog | P4 Combination recipes
+- Premium product | P4 Combination recipes
+- Fintech app | P4 Combination recipes

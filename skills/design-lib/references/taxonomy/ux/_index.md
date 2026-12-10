@@ -1,0 +1,223 @@
+# UX Taxonomy index (220 keywords)
+name | Korean alias | part and category. Open the matching P-file for the full record.
+
+- Alphabetical Scheme | P1 Organization Schemes
+- Chronological Scheme | P1 Organization Schemes
+- Geographical Scheme | P1 Organization Schemes
+- Topical Scheme | P1 Organization Schemes
+- Task-oriented Scheme | P1 Organization Schemes
+- Audience-specific Scheme | P1 Organization Schemes
+- Hybrid Scheme | P1 Organization Schemes
+- Hierarchy | P1 Organization Structures
+- Flat Hierarchy | P1 Organization Structures
+- Deep Hierarchy | P1 Organization Structures
+- Polyhierarchy | P1 Organization Structures
+- Hypertext Structure | P1 Organization Structures
+- Database / Relational Model | P1 Organization Structures
+- Faceted Classification | P1 Organization Structures
+- Social Classification | P1 Organization Structures
+- Metadata | P1 Metadata & Vocabulary
+- Content Model | P1 Metadata & Vocabulary
+- Content Type | P1 Metadata & Vocabulary
+- Controlled Vocabulary | P1 Metadata & Vocabulary
+- Taxonomy (Data) | P1 Metadata & Vocabulary
+- Folksonomy / Tagging | P1 Metadata & Vocabulary
+- Cross-referencing | P1 Metadata & Vocabulary
+- Sidebar + Nested Pages | P2 Navigation Models
+- Sidebar + Flat Content | P2 Navigation Models
+- Top Nav + Contextual Sidebar | P2 Navigation Models
+- Bottom Tab Bar | P2 Navigation Models
+- Navigation Rail | P2 Navigation Models
+- Top Tab Bar | P2 Navigation Models
+- Drawer Navigation | P2 Navigation Models
+- Hub-and-spoke | P2 Navigation Models
+- Sequential / Wizard | P2 Navigation Models
+- Dashboard-centric | P2 Navigation Models
+- Canvas / Freeform | P2 Navigation Models
+- Conversational | P2 Navigation Models
+- Feed-based | P2 Navigation Models
+- Command Palette | P2 Navigation Models
+- Split View | P2 Navigation Models
+- Breadcrumb + Drilldown | P2 Navigation Models
+- Fullscreen Immersive | P2 Navigation Models
+- Timeline / Feed Nav | P2 Navigation Models
+- Global Navigation (GNB) | P2 Navigation Types
+- Local Navigation (LNB) | P2 Navigation Types
+- Contextual Navigation | P2 Navigation Types
+- Utility Navigation | P2 Navigation Types
+- Courtesy Navigation | P2 Navigation Types
+- Footer Navigation | P2 Navigation Types
+- Guided Navigation | P2 Navigation Types
+- Sitemap Page | P2 Navigation Types
+- A-Z Index Page | P2 Navigation Types
+- Contextual Action Bar | P2 Navigation Types
+- Search Zone | P3 Search Types
+- Faceted Search | P3 Search Types
+- Advanced Search | P3 Search Types
+- Federated Search | P3 Search Types
+- Instant Search | P3 Search Types
+- Scoped Search | P3 Search Types
+- Best Bets | P3 Search Types
+- Sidebar Filter | P3 Filter Patterns
+- Top Bar Filter | P3 Filter Patterns
+- Bottom Sheet Filter | P3 Filter Patterns
+- Filter Chip | P3 Filter Patterns
+- Active Filter Summary | P3 Filter Patterns
+- Sort Control | P3 Filter Patterns
+- Saved Search / Filter | P3 Filter Patterns
+- Search Results: List | P3 Search Results & Assistance
+- Search Results: Card Grid | P3 Search Results & Assistance
+- Search Results: Map | P3 Search Results & Assistance
+- Search Results: Table | P3 Search Results & Assistance
+- Search with Preview | P3 Search Results & Assistance
+- No Results Page | P3 Search Results & Assistance
+- Recent Search | P3 Search Results & Assistance
+- Trending Search | P3 Search Results & Assistance
+- Infinite Scroll | P3 Search Results & Assistance
+- Load More Button | P3 Search Results & Assistance
+- Landing Page | P4 Marketing & Conversion
+- Pricing Page | P4 Marketing & Conversion
+- Comparison Page | P4 Marketing & Conversion
+- Product Listing Page (PLP) | P4 E-commerce
+- Product Detail Page (PDP) | P4 E-commerce
+- Cart Page | P4 E-commerce
+- Checkout Page | P4 E-commerce
+- Dashboard Page | P4 App / SaaS
+- List / Index Page | P4 App / SaaS
+- Detail Page | P4 App / SaaS
+- Form Page | P4 App / SaaS
+- Settings Page | P4 App / SaaS
+- Profile / Account | P4 App / SaaS
+- Notification Center | P4 App / SaaS
+- Activity Feed | P4 App / SaaS
+- Inbox / Messages | P4 App / SaaS
+- Content Editor | P4 App / SaaS
+- Kanban Board | P4 App / SaaS
+- Calendar / Schedule | P4 App / SaaS
+- Analytics / Reports | P4 App / SaaS
+- File Manager | P4 App / SaaS
+- Map Page | P4 App / SaaS
+- User / Team Management | P4 App / SaaS
+- Billing / Subscription | P4 App / SaaS
+- Media Gallery | P4 App / SaaS
+- Documentation / Help | P4 App / SaaS
+- Login Page | P4 Auth & Entry
+- Register / Signup | P4 Auth & Entry
+- Onboarding Page | P4 Auth & Entry
+- Welcome / Get Started | P4 Auth & Entry
+- Search Results Page | P4 System & Status
+- Error Page (404, 500) | P4 System & Status
+- Empty State Page | P4 System & Status
+- Maintenance Page | P4 System & Status
+- Permission Denied (403) | P4 System & Status
+- Terms / Legal | P4 System & Status
+- Email + Password Login | P5 Entry Flows
+- Social / SSO Login | P5 Entry Flows
+- Magic Link Login | P5 Entry Flows
+- Phone / OTP Login | P5 Entry Flows
+- Multi-factor Auth (MFA) | P5 Entry Flows
+- Single-page Signup | P5 Entry Flows
+- Multi-step Signup | P5 Entry Flows
+- Password Reset | P5 Entry Flows
+- Invite / Referral Flow | P5 Entry Flows
+- Deep Link Entry | P5 Entry Flows
+- Onboarding Tour | P5 Onboarding Flows
+- Onboarding Checklist | P5 Onboarding Flows
+- Progressive Onboarding | P5 Onboarding Flows
+- Sample Data Onboarding | P5 Onboarding Flows
+- Empty → First Use | P5 Onboarding Flows
+- Search → Filter → List → Detail | P5 Discovery Flows
+- Browse → Category → Item | P5 Discovery Flows
+- Feed → Detail → Related | P5 Discovery Flows
+- Map → List → Detail | P5 Discovery Flows
+- Compare → Evaluate → Select | P5 Discovery Flows
+- Recommendation / Discover | P5 Discovery Flows
+- Single Form Create | P5 Action Flows
+- Multi-step Wizard Create | P5 Action Flows
+- Inline Edit | P5 Action Flows
+- Full Page Edit | P5 Action Flows
+- Modal Edit | P5 Action Flows
+- Delete + Confirmation | P5 Action Flows
+- Delete + Undo (Soft Delete) | P5 Action Flows
+- Destructive + Type Confirm | P5 Action Flows
+- Checkout Flow | P5 Action Flows
+- One-click Purchase | P5 Action Flows
+- File Upload | P5 Action Flows
+- Import / Migration | P5 Action Flows
+- Export / Download | P5 Action Flows
+- Bulk Action | P5 Action Flows
+- Configurator Flow | P5 Action Flows
+- Settings Change | P5 Management Flows
+- Profile Edit | P5 Management Flows
+- Permission Request | P5 Management Flows
+- Role / Permission Mgmt | P5 Management Flows
+- Subscription Upgrade | P5 Management Flows
+- Notification Settings | P5 Management Flows
+- Account Deletion | P5 Management Flows
+- Error → Recovery | P5 State & Cycle Flows
+- Offline → Sync | P5 State & Cycle Flows
+- Upgrade Prompt | P5 State & Cycle Flows
+- Review / Rating | P5 State & Cycle Flows
+- Feedback / Survey | P5 State & Cycle Flows
+- Undo / Redo | P6 Data Management
+- Auto-save | P6 Data Management
+- Manual Save | P6 Data Management
+- Inline Validation | P6 Data Management
+- Optimistic UI | P6 Data Management
+- Drag and Drop | P6 Data Management
+- Multi-select + Bulk Action | P6 Data Management
+- Progressive Disclosure | P6 Information Disclosure
+- Responsive Disclosure | P6 Information Disclosure
+- Chunking | P6 Information Disclosure
+- Skeleton Loading | P6 Information Disclosure
+- Lazy Loading | P6 Information Disclosure
+- Placeholder Content | P6 Information Disclosure
+- Forcing Function | P6 User Assistance
+- Contextual Help / Tooltip | P6 User Assistance
+- Coach Mark / Spotlight | P6 User Assistance
+- Keyboard Shortcuts | P6 User Assistance
+- Personalization | P6 User Assistance
+- Customization | P6 User Assistance
+- Conceptual Model | P6 User Assistance
+- Pull to Refresh | P6 Mobile & Gesture
+- Swipe Actions | P6 Mobile & Gesture
+- Long Press / Context Menu | P6 Mobile & Gesture
+- Copy to Clipboard | P6 Utility Actions
+- Favorite / Bookmark | P6 Utility Actions
+- Share Action | P6 Utility Actions
+- Dark Mode Toggle | P6 Utility Actions
+- Language Switcher | P6 Utility Actions
+- Real-time Collaboration | P6 Utility Actions
+- Banner Blindness | P6 Utility Actions
+- Debounce / Throttle | P6 Utility Actions
+- Empty State | P7 State types
+- First Use / Virgin State | P7 State types
+- Loading State | P7 State types
+- Error State | P7 State types
+- Success State | P7 State types
+- No Results State | P7 State types
+- Offline State | P7 State types
+- Permission Denied | P7 State types
+- Partial Load State | P7 State types
+- Stale Data State | P7 State types
+- Pending / Processing | P7 State types
+- Rate Limited | P7 State types
+- Maintenance | P7 State types
+- Conflict State | P7 State types
+- Expired / Timeout | P7 State types
+- Disabled / Read-only | P7 State types
+- Above the Fold | P7 State types
+- F-Pattern | P8 Reading Patterns
+- Z-Pattern | P8 Reading Patterns
+- Prompt Input | P9 AI-specific Patterns
+- Streaming Response | P9 AI-specific Patterns
+- Regenerate / Retry | P9 AI-specific Patterns
+- AI Suggestion | P9 AI-specific Patterns
+- Confidence Indicator | P9 AI-specific Patterns
+- Source Citation | P9 AI-specific Patterns
+- Human-in-the-loop | P9 AI-specific Patterns
+- AI Guardrail | P9 AI-specific Patterns
+- Conversation Thread | P9 AI-specific Patterns
+- AI Loading / Thinking | P9 AI-specific Patterns
+- Template / Preset Prompt | P9 AI-specific Patterns
+- Parameter Tuner | P9 AI-specific Patterns

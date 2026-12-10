@@ -1,0 +1,65 @@
+# AI Slop Taxonomy index (62 keywords)
+name | Korean alias | part and category. Open the matching P-file for the full record.
+
+- Purple-Blue Gradient | 보라-파랑 그라디언트 | strong | P1 Gradient & Color
+- Indigo-500 Accent | 인디고 액센트 | weak | P1 Gradient & Color
+- Everywhere Glow | 도처의 컬러 글로우 | weak | P1 Gradient & Color
+- Iridescent Computational Palette | 무지갯빛 계산적 팔레트 | weak | P1 Gradient & Color
+- Mesh/Aurora Background Default | 메시·오로라 배경 디폴트 | weak | P1 Gradient & Color
+- Saturated Multicolor Palette | 풀채도 다색 팔레트 | weak | P1 Gradient & Color
+- Floating Gradient Orb | 떠다니는 그라디언트 오브 | weak | P1 Gradient & Color
+- Cream + Serif + Sage Default | 크림·세리프·세이지 기본값 | weak | P1 Gradient & Color
+- Safe Green Regression | 세이프 그린 회귀 | weak | P1 Gradient & Color
+- Glassmorphism Default | 글래스모피즘 디폴트 | weak | P1 Surface & Theme
+- Permanent Dark Mode | 상시 다크모드 | weak | P1 Surface & Theme
+- Low-Contrast Body | 저대비 본문 | strong | P1 Surface & Theme
+- Ubiquitous Soft Shadow | 무차별 소프트 섀도 | weak | P1 Surface & Theme
+- Inter for Everything | Inter 도배 | weak | P2 Typeface Defaults
+- Italic Serif Accent Word | 이탤릭 세리프 강조어 | strong | P2 Typeface Defaults
+- Repeated Font Combos | 반복 폰트 조합 | weak | P2 Typeface Defaults
+- All-Caps Eyebrow / Title Case | 대문자 라벨·타이틀케이스 | weak | P2 Typeface Defaults
+- Monospace Body Aesthetic | 모노스페이스 본문 미감 | weak | P2 Typeface Defaults
+- Gradient Text | 그라디언트 텍스트 | weak | P2 Type Effects
+- Extreme Hierarchy Cliché | 극단 위계 클리셰 | weak | P2 Type Effects
+- Centered Hero | 가운데 정렬 히어로 | strong | P3 Page Skeleton
+- Fixed Section Stack | 정형 섹션 순서 | strong | P3 Page Skeleton
+- Icon-Top 3 Feature Cards | 아이콘 상단 3열 피처 카드 | strong | P3 Page Skeleton
+- Numbered 1-2-3 Steps | 1-2-3 단계 레이아웃 | weak | P3 Page Skeleton
+- Canned SaaS Skeleton | SaaS 통짜 골격 | strong | P3 Page Skeleton
+- Bento Grid Overuse | 벤토 그리드 남용 | weak | P3 Grid & Sizing
+- Uniform Rounding & Sizing | 균일 라운드·사이즈 | weak | P3 Grid & Sizing
+- Excessive Card Nesting | 과도한 카드 중첩 | weak | P3 Grid & Sizing
+- Stat Banner Row | 지표 배너 행 | weak | P3 Grid & Sizing
+- Over-Rounded Corners | 과도한 라운드 모서리 | weak | P3 Grid & Sizing
+- shadcn Default Look | shadcn 디폴트 | strong | P4 Kit Defaults
+- Lucide-Only Icons | Lucide 아이콘 일색 | weak | P4 Kit Defaults
+- Pill Eyebrow Badge | 헤드라인 위 알약 라벨 | strong | P4 Kit Defaults
+- Colored Left Border Cards | 카드 좌측 컬러 스트라이프 | weak | P4 Kit Defaults
+- Dead "Get Started" CTA | 작동 안 하는 CTA | strong | P4 Kit Defaults
+- Emoji Icon Navigation | 이모지 네비게이션 | weak | P4 Kit Defaults
+- Sparkle AI Branding | 4각 스파클 AI 브랜딩 | weak | P4 Kit Defaults
+- Decorative Status Dots | 장식용 상태 점 | weak | P4 Kit Defaults
+- Corporate Memphis | 코퍼릿 멤피스 | strong | P5 Generated Imagery
+- Plastic AI Illustration | 플라스틱 AI 일러스트 | strong | P5 Generated Imagery
+- Octane 3D Blob / Neon Render | 옥테인 3D 블롭·네온 렌더 | weak | P5 Generated Imagery
+- AI Stock Smoothness & Anatomy Glitches | AI 스톡 매끈함·해부 오류 | strong | P5 Generated Imagery
+- Generic AI Logo Tropes | AI 로고 클리셰 | weak | P5 Generated Imagery
+- Em-Dash Overuse | em-dash 남발 | weak | P6 Phrasing & Punctuation
+- AI Buzzword Stack | AI 상투어 더미 | strong | P6 Phrasing & Punctuation
+- Vague Aspirational Headline | 막연한 포부형 헤드라인 | strong | P6 Phrasing & Punctuation
+- Rule of Three Everywhere | 3의 법칙 남용 | weak | P6 Phrasing & Punctuation
+- Not Just X but Y | 대조 구문 반복 | weak | P6 Phrasing & Punctuation
+- Bold-Header Colon Lists | 볼드 헤더 콜론 리스트 | weak | P6 Phrasing & Punctuation
+- Emoji Overuse | 이모지 남발 | weak | P6 Phrasing & Punctuation
+- Hedging Language | 책임 회피 어법 | weak | P6 Phrasing & Punctuation
+- Korean AI Translationese | 한국어 AI 번역투 | strong | P6 Phrasing & Punctuation
+- Generic Fade-In on Scroll | 천편일률 페이드인 | weak | P7 Motion Defaults
+- Motion Without Meaning | 의미 없는 모션 | weak | P7 Motion Defaults
+- Missing Micro-Interactions | 마이크로 인터랙션 부재 | weak | P7 Motion Defaults
+- Parallax & Marquee Overuse | 패럴랙스·마키 남용 | weak | P7 Motion Defaults
+- Mean-Best Aesthetic | 평균의 평균 미감 | strong | P8 Root Causes
+- Vague Taste-Word Prompting | 취향 단어만 던지기 | strong | P8 Root Causes
+- No Brand Constraint | 제약 부재 | strong | P8 Root Causes
+- Differentiation Failure | 차별화 실패 | strong | P8 Root Causes
+- No Pre-Implementation Verification | 구현 전·후 검증 부재 | strong | P8 Root Causes
+- Cargo Cult of 2020 Web | 2020 웹의 화석화 | weak | P8 Root Causes

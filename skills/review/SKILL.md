@@ -10,7 +10,7 @@ Comprehensive audit on the specified file or component. **Default deliverable is
 
 ## Required reading
 
-Read `../design-lib.md` first — every section becomes a verification checklist for this audit. Then Read the target file(s).
+Read `../design-lib/core.md` (and the project's `DESIGN.md`, so declared deviations are not flagged; undeclared ones are) first — every section becomes a verification checklist for this audit. Then Read the target file(s).
 
 For a deeper craft pass (motion edge cases, clip-path use, gesture interactions, performance), also Read `../emil-design-eng/SKILL.md`.
 
@@ -47,13 +47,13 @@ This forces the auditor to walk the wrapper-class chain. Most cross-page CSS bug
 - **Reduced motion missing.** Animations using `@keyframes` (especially infinite ones) with no matching `@media (prefers-reduced-motion: reduce)` override.
 - `:hover` declarations not wrapped in `@media (hover: hover)`.
 
-### 5. **Audit** against each `design-lib.md` section as a checklist, using the screenshot as the source of truth:
-   - **Principles** — anti-slop defaults, one bold decision, complexity matches ambition
+### 5. **Audit** against each `design-lib/core.md` section as a checklist, using the screenshot as the source of truth:
+   - **Principles** — one bold decision, complexity matches ambition; run `../design-lib/references/slop/gate.md` (regex signals on the code, judgment entries on the screenshot) and report strong findings first
    - **Color** — specific hex values; layered transparency for atmosphere
    - **Typography** — smoothing, `text-wrap: balance/pretty`, tabular-nums, no generic system fonts unless intentional
    - **Spacing** — concentric radius, optical alignment, 40×40 hit areas, consistent rhythm
    - **Surfaces** — shadows over borders, image outlines, atmospheric backgrounds
-   - **Motion** — no `transition: all`; split/staggered enters; subtle exits; `scale(0.95)` not `scale(0)`; easing; sub-300ms; `prefers-reduced-motion`; hover gated `@media (hover: hover)`; `scale(0.96)` on `:active`; origin-aware popovers; GPU-only properties; `will-change` sparingly
+   - **Motion** — no `transition: all`; split/staggered enters (about 100ms for a few hero chunks, 30-80ms in lists); exits shorter, smaller and softer; `scale(0.95)` not `scale(0)`; easing from the core tokens (never `ease-in`); everything under 300ms; no keyboard-initiated animation; more than 5 animated components on a page needs the user's OK; `prefers-reduced-motion`; hover gated `@media (hover: hover)`; `scale(0.97)` on `:active` (range 0.95-0.98); origin-aware popovers; GPU-only properties; `will-change` sparingly
    - **Iconography** — library matches vibe; consistent stroke/weight
    - **Accessibility** — semantic HTML, ARIA where needed, keyboard nav, visible focus, WCAG-AA contrast, screen-reader content order
    - **AI Interactions** *(if AI features present)* — AI-generated content labeled; provenance/citations; confidence communicated; streaming for >2s generation; suggestions are proposals (accept/reject/edit/regenerate); diffs on rewrites; refusals/errors explained; hallucination guards on factual extraction; touchpoint matches task (forms vs chat vs commands)
@@ -112,7 +112,7 @@ Self-contained — no external CSS/JS dependencies. One `<style>` block, one `<s
   - `.viz.viz-before` (left, red left-border): the **current** broken/incorrect state. Prefer an actual screenshot crop of the rendered page (from the Playwright capture in step 2). Fall back to an inline-HTML mockup when a screenshot would be unclear (e.g. behavioral / motion-only issues).
   - `.viz.viz-after` (right, green left-border): inline HTML rendering the **proposed** fix.
   - For purely behavioral issues that have no clean visual (e.g. `transition: all`, missing `prefers-reduced-motion`, hover-gating, ARIA live regions), use the `.vbeh` pattern: a single row of `[emoji icon] [one-sentence explanation]`. Don't fake a visual just to fill the slot.
-- **Why:** one paragraph citing the relevant `design-lib.md` rule.
+- **Why:** one paragraph citing the relevant `design-lib/core.md` rule.
 - **Apply this fix** checkbox (default: checked). Unchecking dims the whole card.
 - Optional **notes** text input (single-line, slim) — for the user to scribble "do it but with different copy" / "skip on mobile" / etc. Goes into JSON output, agent reads on paste-back.
 
@@ -167,7 +167,7 @@ Build the `before` / `after` previews using only inline HTML + scoped CSS — no
 - **Concentric radius** — nested `<div>` mockup with outer `mock-radius-card` and inner `mock-radius-inner` showing the radius mismatch.
 - **Contrast / typography** — actual text rendered at the actual color/size, with a small annotation line below in mono.
 - **Component cards** — for AI labels / outfit cards / receipt cards, render a faithful miniature of the component with and without the label / action / etc.
-- **Press / state demos** — render the same element twice side-by-side, one with `transform: scale(0.96)`, with an arrow between them.
+- **Press / state demos** — render the same element twice side-by-side, one with `transform: scale(0.97)`, with an arrow between them.
 - **Behavioral fallback** — `<div class="vbeh"><span class="vbeh-icon">⚠️</span><span>one sentence</span></div>` when no clean visual exists.
 
 Below every mockup, add a one-line monospace annotation explaining what the visual demonstrates (e.g. *"~24px tall · dashed = current hit area"* / *"40px tall · WCAG-friendly"*). The annotation is critical when the visual difference is subtle.
@@ -205,7 +205,7 @@ End with: **X issues found** — Y quick fixes, Z architectural.
 - Does not edit source files during the audit. Suggestions only — the user (or `pinpoint`) applies them after reviewing the HTML.
   - *Exception:* after the user pastes back approved JSON and the agent applies fixes, the skill **does** run the post-fix regression pass (step 8) to catch fixes that introduced new bugs.
 - Does not redesign. If the structure is wrong, flag it as architectural and describe the recommended shape; let the user decide whether to commit.
-- Does not lint syntax or run tests. Audits are against `design-lib.md` craft rules, not correctness.
+- Does not lint syntax or run tests. Audits are against `design-lib/core.md` craft rules, not correctness.
 - Does **not** ship without a rendered screenshot, including when Playwright MCP can't reach the page (no dev server, route 404, framing blocked): ask the user for one first (step 2).
 
 ## Failure modes this skill must guard against
