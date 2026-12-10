@@ -18,7 +18,7 @@ explore → design → pinpoint → review
 - **`explore/`** — diverging mode. Generates 2–4 distinct visual directions (vibe, palette, typography, layout, iconography) with reasoning. Front of the flow when there's no chosen aesthetic yet.
 - **`design/`** — build mode. Takes a chosen direction and produces structured UI code — hierarchy, alignment, components, layout. Honors the locked-in choices from `explore`.
 - **`pinpoint/`** — converging mode. Surgical edits on specific elements. Only touches what's pointed to. Versions every change.
-- **`review/`** — pre-ship audit. Walks `design-lib.md` as a verification checklist; outputs a findings table; doesn't edit.
+- **`review/`** — pre-ship audit. Renders the page, runs a foot-gun grep, walks `design-lib.md` as a verification checklist, and produces an editable review HTML (chat-side table only on request). Doesn't edit source; runs a regression screenshot pass after approved fixes are applied. Project-specific checks live in `review/references/project-footguns.md`.
 
 The four working skills have sharp non-overlapping `description:` fields, so Claude Code auto-routes based on what you say — no dispatcher needed.
 
@@ -29,13 +29,17 @@ The four working skills have sharp non-overlapping `description:` fields, so Cla
 - **`emil-design-eng/`** — Emil Kowalski's design engineering philosophy. Spring animations, clip-path techniques, gestures, performance, the Sonner build principles. Source: [github.com/emilkowalski/skill](https://github.com/emilkowalski/skill). Course: [animations.dev](https://animations.dev/).
 - **`humanizer/`** — rewrite AI-generated text to sound natural. Standalone, unrelated to the design suite. Customized version of [github.com/blader/humanizer](https://github.com/blader/humanizer).
 
+### Utilities (standalone, not part of the design suite)
+
+- **`figma-design-system-extractor/`** — audits a live page and produces a Figma-ready design system spec (tokens, foundations, components). Works standalone.
+
+### Private notes
+
+Any `*.local.md` file is git-ignored. Skills load one when it sits next to them (for example `humanizer/voice.local.md`, `review/references/project-footguns.local.md`), so personal voice notes and project-specific checks stay out of this public repo.
+
 ### Credits absorbed into `design-lib.md`
 
 - Jakub Krehel's [Details that make interfaces feel better](https://github.com/jakubkrehel/make-interfaces-feel-better) — most of the polish principles (concentric radius, optical alignment, hit areas, scale-on-press, tabular numbers, text wrapping, image outlines) and the contextual icon-animation recipe (verbatim) are now in `design-lib.md`. The standalone skill was retired to avoid duplication; attribution stays here.
-
-## Companion skills (install separately)
-
-- **`frontend-design`** (Anthropic, Apache 2.0) — distinctive production-grade UI generator. Source: [anthropics/skills](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md). `explore` treats `frontend-design`'s philosophy as the quality bar for every direction it proposes.
 
 ## External references (not installed — linked from `design-lib.md`)
 
@@ -67,7 +71,7 @@ The four working skills (`explore`, `design`, `pinpoint`, `review`) Read `../des
 
 ### Pick and choose
 
-The design suite is designed to work together — `explore`, `design`, `pinpoint`, `review`, plus `design-lib.md`. Installing one without the library won't break anything but loses the shared reference. The Tier-2 deep references (`emil-design-eng`, `make-interfaces-feel-better`) are optional and only loaded when a working skill chooses to.
+The design suite is designed to work together — `explore`, `design`, `pinpoint`, `review`, plus `design-lib.md`. Installing one without the library won't break anything but loses the shared reference. The Tier-2 deep reference (`emil-design-eng`) is optional and only loaded when a working skill chooses to.
 
 `humanizer` works standalone.
 
@@ -82,14 +86,14 @@ Just describe what you want — Claude Code routes to the right skill based on i
 | "polish this" / "tweak the spacing" / "make this cleaner" | `pinpoint` |
 | "review this before shipping" / "audit this" / "feels off" | `review` |
 
-Each working skill Reads `design-lib.md` for the relevant section(s) and only pulls from `emil-design-eng/` or `make-interfaces-feel-better/` when depth beyond the synthesis is needed.
+Each working skill Reads `design-lib.md` for the relevant section(s) and only pulls from `emil-design-eng/` when depth beyond the synthesis is needed.
 
 ## Adding to the library
 
-`design-lib.md` has a strict 8-section outline: Principles, Color, Typography, Spacing, Surfaces, Motion, Iconography, Accessibility. New entries fit one of those headings. If something doesn't fit, it probably belongs in a Tier-2 deep reference.
+`design-lib.md` has a strict 9-section outline: Principles, Color, Typography, Spacing, Surfaces, Motion, Iconography, Accessibility, AI Interactions. New entries fit one of those headings. If something doesn't fit, it probably belongs in a Tier-2 deep reference.
 
 ## License
 
 Skills authored by me are MIT — use, fork, modify freely.
 
-Third-party skills (`humanizer`, `emil-design-eng`, `make-interfaces-feel-better`) are included under their original licenses; consult the source repos linked above for terms.
+Third-party skills (`humanizer`, `emil-design-eng`) are included under their original licenses; consult the source repos linked above for terms.

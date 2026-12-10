@@ -10,7 +10,7 @@ You are in **diverging** mode. The user wants to see possibilities, not commit y
 
 ## Position in the design suite
 
-`explore` is the front of the flow: **explore** → design → pinpoint → review. Each direction you propose must clear `frontend-design`'s quality bar — bold, intentional, no AI-slop defaults. After the user picks a direction, hand off to **design** for the build, or **pinpoint** for surgical iteration.
+`explore` is the front of the flow: **explore** → design → pinpoint → review. Each direction you propose must be bold and intentional and must avoid the AI-slop defaults listed in `../design-lib.md` §Principles. After the user picks a direction, hand off to **design** for the build, or **pinpoint** for surgical iteration.
 
 ## Required reading
 

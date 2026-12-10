@@ -1,6 +1,6 @@
 # Design Library
 
-Synthesized reference for the design suite (`explore`, `design`, `pinpoint`, `review`). Tier 1 — fast synthesis. For deeper craft, follow the **For depth** pointers to `emil-design-eng/SKILL.md` and `make-interfaces-feel-better/SKILL.md`.
+Synthesized reference for the design suite (`explore`, `design`, `pinpoint`, `review`). Tier 1 — fast synthesis. For deeper craft, follow the **For depth** pointers to `emil-design-eng/SKILL.md`.
 
 **Section contract.** New entries fit one of these nine headings — no others. If something doesn't fit, it probably belongs in a Tier-2 file.
 

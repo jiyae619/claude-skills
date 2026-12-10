@@ -16,7 +16,7 @@ You are in **converging** mode. A direction exists; the user wants targeted refi
 
 Before editing, Read the relevant section(s) of `../design-lib.md` for the element being changed (e.g. §Motion for a hover tweak, §Typography for text adjustments, §Spacing for layout fixes). You don't need the whole file — just what's relevant.
 
-For depth on the specific element type, Read `../make-interfaces-feel-better/SKILL.md` (polish recipes with values) or `../emil-design-eng/SKILL.md` (deeper craft).
+For deeper craft on the specific element type (springs, gesture work, performance edge cases), Read `../emil-design-eng/SKILL.md`. The polish recipes with values now live in `../design-lib.md`.
 
 ## Rules
 
