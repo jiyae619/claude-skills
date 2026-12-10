@@ -126,6 +126,10 @@ These came from `ce-frontend-design` and are not covered by the 62 entries. They
 
 Read `../design-lib/references/slop/gate.md` again (a second read, not a recollection of the first), then run it after building: `python3 -I ../design-lib/scripts/slop_check.py <files>` for code and hybrid entries, then a read of the screenshot and copy for the judgment entries it lists (for example the cream, serif and warm-accent default). Strong findings block "done" until fixed or justified. Weak findings are reported as advisories.
 
+## Step 3b: UI check (required)
+
+Run `python3 -I ../design-lib/scripts/ui_check.py <files>` on the source (motion, focus, reduced motion, hover gating, semantics, plural copy). Then, in the browser you use for Step 5, evaluate the contents of `../design-lib/scripts/ui_probe.js` against the rendered page for hit area (40px minimum), contrast, overflow and accessible names. Fix every FAIL. Read every WARN and keep or dismiss it with a reason. The probe cannot see background images or gradients; it reports how many it skipped.
+
 ## Step 4: Litmus checks
 
 A quick self-review. Not every check applies everywhere.
@@ -159,6 +163,6 @@ If the user adjusted a choice during the build (a color, a font, a motion cap), 
 Start with:
 > **Design mode**: building [feature or component]
 
-A build is not reported as done without a **Slop gate** line in the final message: the script's entry count and exit status, each `confirm` hit you kept or dismissed with the reason, and the judgment entries you decided by eye. If you did not run the script, say so instead of calling the build clean.
+A build is not reported as done without a **UI check** line (ui_check.py FAIL/WARN counts, and the probe's four numbers, or why the probe was skipped) and a **Slop gate** line in the final message. The Slop gate line is: the script's entry count and exit status, each `confirm` hit you kept or dismissed with the reason, and the judgment entries you decided by eye. If you did not run the script, say so instead of calling the build clean.
 
 Show the brief, then build. After the build, suggest the next phase: `pinpoint` if specific elements need refinement, `review` if it is near ship-ready.

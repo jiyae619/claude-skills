@@ -55,7 +55,7 @@ This forces the auditor to walk the wrapper-class chain. Most cross-page CSS bug
    - **Surfaces** — shadows over borders, image outlines, atmospheric backgrounds
    - **Motion** — no `transition: all`; split/staggered enters (about 100ms for a few hero chunks, 30-80ms in lists); exits shorter, smaller and softer; `scale(0.95)` not `scale(0)`; easing from the core tokens (never `ease-in`); everything under 300ms; no keyboard-initiated animation; more than 5 animated components on a page needs the user's OK; `prefers-reduced-motion`; hover gated `@media (hover: hover)`; `scale(0.97)` on `:active` (range 0.95-0.98); origin-aware popovers; GPU-only properties; `will-change` sparingly
    - **Iconography** — library matches vibe; consistent stroke/weight
-   - **Accessibility** — semantic HTML, ARIA where needed, keyboard nav, visible focus, WCAG-AA contrast, screen-reader content order
+   - **Accessibility** — semantic HTML, ARIA where needed, keyboard nav, visible focus, WCAG-AA contrast, screen-reader content order. Run `python3 -I ../design-lib/scripts/ui_check.py <files>` and evaluate `../design-lib/scripts/ui_probe.js` on the rendered page (hit area, contrast, overflow, accessible names) before judging by eye
    - **AI Interactions** *(if AI features present)* — AI-generated content labeled; provenance/citations; confidence communicated; streaming for >2s generation; suggestions are proposals (accept/reject/edit/regenerate); diffs on rewrites; refusals/errors explained; hallucination guards on factual extraction; touchpoint matches task (forms vs chat vs commands)
 
 ### 6. **Only flag actual issues found.** No theoretical concerns.
