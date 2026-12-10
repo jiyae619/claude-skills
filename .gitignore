@@ -3,3 +3,6 @@
 *.swo
 .idea/
 .vscode/
+
+# Private notes: loaded by skills when present, never committed
+*.local.md

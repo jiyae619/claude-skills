@@ -1,0 +1,36 @@
+# Design Movement index (33)
+name | Korean alias | stream | emerged
+
+- Swiss Style | 스위스 스타일 | functionalist | 1950
+- Minimalism (Digital/UI) | 디지털 미니멀리즘 | functionalist | 1995
+- Metro | Metro | functionalist | 2010
+- Flat Design | 플랫 디자인 | functionalist | 2013
+- Material Design | 머티리얼 디자인 | functionalist | 2014
+- Fluent Design | Fluent 디자인 | functionalist | 2017
+- Material You | 머티리얼 유 | functionalist | 2021
+- Swiss Revival 2.0 | 스위스 리바이벌 2.0 | functionalist | 2018
+- Editorial Utilitarian | 에디토리얼 유틸리테리언 | functionalist | 2020
+- Bento Grid | 벤토 그리드 | functionalist | 2023
+- K-Fintech Friendly Minimal | K-핀테크 친화 미니멀 | functionalist | 2018
+- Command Palette | 커맨드 팔레트 | functionalist | 2011
+- Skeuomorphism | 스큐어모피즘 | material-metaphor | 2000.0
+- Glassmorphism | 글래스모피즘 | material-metaphor | 2020
+- Neumorphism | 뉴모피즘 | material-metaphor | 2019
+- Claymorphism | 클레이모피즘 | material-metaphor | 2021
+- Frutiger Aero | 프루티거 에어로 | material-metaphor | 2004
+- Liquid Glass | 리퀴드 글래스 | material-metaphor | 2025
+- Memphis Group | 멤피스 그룹 | expressive | 1980
+- Maximalism | 맥시멀리즘 | expressive | 2022
+- Y2K / Pixel Revival | Y2K 부활 | expressive | 1998
+- Corporate Memphis | 코퍼레이트 멤피스 | expressive | 2017
+- Anti-AI Crafting | 안티 AI 수공예 | expressive | 2025
+- Serif / Heritage Revival | 세리프 헤리티지 부활 | expressive | 2023
+- Psychedelic Poster | 사이키델릭 포스터 | resistance | 1966
+- New Wave Typography | 뉴 웨이브 타이포그래피 | resistance | 1970
+- Grunge / Deconstructed | 그런지 | resistance | 1990
+- Web Brutalism | 웹 브루탈리즘 | resistance | 2014
+- Neobrutalism | 네오브루탈리즘 | resistance | 2021
+- Dark-SaaS / Linear Look | 다크 SaaS 룩 | interaction | 2023
+- Generative / Adaptive UI | 생성형 UI | interaction | 2023
+- visionOS Spatial UI | visionOS 공간 UI | interaction | 2024
+- Agentic Interface | 에이전틱 인터페이스 | interaction | 2024

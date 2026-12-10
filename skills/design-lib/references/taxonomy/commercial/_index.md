@@ -1,0 +1,390 @@
+# Commercial Photographic Taxonomy index (387 keywords)
+name | Korean alias | part and category. Open the matching P-file for the full record.
+
+- ultra-wide 14mm | 초광각 14mm | P1 A. focal length / perspective
+- wide-angle 24mm | 광각 24mm | P1 A. focal length / perspective
+- wide-normal 35mm | 준광각 35mm | P1 A. focal length / perspective
+- normal 50mm | 표준 50mm | P1 A. focal length / perspective
+- short-tele 85mm | 준망원 85mm | P1 A. focal length / perspective
+- telephoto 135mm | 망원 135mm | P1 A. focal length / perspective
+- long-tele 200mm | 장망원 200mm | P1 A. focal length / perspective
+- fisheye | 어안 | P1 A. focal length / perspective
+- perspective-compression | 원근 압축 | P1 A. focal length / perspective
+- perspective-exaggeration | 원근 과장 | P1 A. focal length / perspective
+- retrofocus-wide | 레트로포커스 광각 | P1 A. focal length / perspective
+- large-aperture-lens | 대구경 렌즈 | P1 A. focal length / perspective
+- macro-lens | 매크로 | P1 A. focal length / perspective
+- shallow-dof | 얕은 심도 | P1 B. aperture / DoF
+- deep-focus | 깊은 심도 | P1 B. aperture / DoF
+- hyperfocal | 과초점거리 | P1 B. aperture / DoF
+- bokeh | 보케 | P1 B. aperture / DoF
+- fast-lens-speed | 렌즈 스피드 | P1 B. aperture / DoF
+- diffraction-softening | 회절 연화 | P1 B. aperture / DoF
+- focus-fall-off | 초점 이탈감 | P1 B. aperture / DoF
+- focus-breathing | 포커스 브리딩 | P1 B. aperture / DoF
+- focus-shift | 초점 이동 | P1 B. aperture / DoF
+- t-stop-vs-f-stop | T스톱/F스톱 | P1 B. aperture / DoF
+- rack-focus | 랙 포커스 | P1 B. aperture / DoF
+- full-frame-look | 풀프레임 룩 | P1 C. sensor / format
+- aps-c-crop | APS-C 크롭 | P1 C. sensor / format
+- super35-look | 슈퍼35 룩 | P1 C. sensor / format
+- medium-format-look | 미디엄 포맷 룩 | P1 C. sensor / format
+- large-format-look | 대형 포맷 룩 | P1 C. sensor / format
+- crop-factor | 크롭 팩터 | P1 C. sensor / format
+- coc-per-format | 포맷별 착란원 | P1 C. sensor / format
+- 2x-squeeze | 2배 스퀴즈 | P1 D. anamorphic
+- 1.3x-squeeze | 1.3배 스퀴즈 | P1 D. anamorphic
+- oval-bokeh | 타원 보케 | P1 D. anamorphic
+- horizontal-blue-flare | 수평 청색 플레어 | P1 D. anamorphic
+- vertical-streak | 수직 스트릭 | P1 D. anamorphic
+- anamorphic-shallow-dof | 아나모픽 얕은 심도 | P1 D. anamorphic
+- desqueeze | 디스퀴즈 | P1 D. anamorphic
+- widescreen-2.39 | 2.39 와이드스크린 | P1 D. anamorphic
+- nd-filter | ND 필터 | P1 E. optical filters
+- nd-density-notation | ND 표기 체계 | P1 E. optical filters
+- pro-mist | 프로미스트 | P1 E. optical filters
+- black-pro-mist | 블랙 프로미스트 | P1 E. optical filters
+- diffusion-soft-focus | 디퓨전·소프트포커스 | P1 E. optical filters
+- polarizer | 편광 필터 | P1 E. optical filters
+- star-filter | 스타 필터 | P1 E. optical filters
+- graduated-nd | 그라데이션 ND | P1 E. optical filters
+- zeiss-micro-contrast-pop | 자이스 마이크로 콘트라스트/팝 | P1 F. lens lineage
+- cooke-look | 쿡 룩 | P1 F. lens lineage
+- k35-look | K35 룩 | P1 F. lens lineage
+- speed-panchro | 스피드 판크로 | P1 F. lens lineage
+- panavision-auto-panatar | 파나비전 오토파나타 | P1 F. lens lineage
+- master-anamorphic | 마스터 아나모픽 | P1 F. lens lineage
+- kowa-anamorphic | 코와 아나모픽 | P1 F. lens lineage
+- lomo-round-front | 로모 라운드프론트 | P1 F. lens lineage
+- iscorama-adapter | 이스코라마 어댑터 | P1 F. lens lineage
+- warm-cine-rendering | 따뜻한 시네 렌더링 | P1 F. lens lineage
+- helios-swirl-bokeh | 헬리오스 소용돌이 보케 | P1 F. lens lineage
+- petzval-swirl | 페츠발 스월 | P1 F. lens lineage
+- lens-flare | 렌즈 플레어 | P1 G. optical artifacts
+- chromatic-aberration | 색수차 | P1 G. optical artifacts
+- halation | 할레이션 | P1 G. optical artifacts
+- vignetting | 비네팅 | P1 G. optical artifacts
+- barrel-distortion | 배럴 왜곡 | P1 G. optical artifacts
+- color-cast | 컬러 캐스트 | P1 G. optical artifacts
+- micro-contrast-glow | 저콘트라스트 글로우 | P1 G. optical artifacts
+- vignetting-mount-crop | 이미지서클 비네팅 | P1 G. optical artifacts
+- long-exposure | 장노출 | P1 H. motion cues
+- panning-blur | 패닝 블러 | P1 H. motion cues
+- frozen-motion | 프로즌 모션 | P1 H. motion cues
+- motion-blur-degree | 모션 블러 정도 | P1 H. motion cues
+- shadow (function) | 그림자 생성 | P2 Universal functions of lighting
+- separation (function) | 분리 | P2 Universal functions of lighting
+- fill (function) | 채움 | P2 Universal functions of lighting
+- key light / main light | 주광 | P2 Role-based lights
+- fill light | 보조광 | P2 Role-based lights
+- back light | 백라이트 | P2 Role-based lights
+- rim light | 림 라이트 | P2 Role-based lights
+- hair light | 헤어 라이트 | P2 Role-based lights
+- shoulder light | 숄더 라이트 | P2 Role-based lights
+- kicker | 키커 | P2 Role-based lights
+- background light | 배경광 | P2 Role-based lights
+- cross-key / inside cross-keys | 크로스 키 | P2 Role-based lights
+- flat lighting / on-axis | 플랫 라이트 | P2 Role-based lights
+- clamshell | 클램셸 | P2 Role-based lights
+- hard light | 하드 라이트 | P2 Light quality: Hard vs Soft
+- soft light | 소프트 라이트 | P2 Light quality: Hard vs Soft
+- relative source size | 상대 광원 크기 | P2 Light quality: Hard vs Soft
+- shadow edge transfer | 그림자 가장자리 전환 | P2 Light quality: Hard vs Soft
+- wrap | 랩(감쌈) | P2 Light quality: Hard vs Soft
+- diffusion | 디퓨전 | P2 Light quality: Hard vs Soft
+- falloff / inverse-square | 감쇠·역제곱 | P2 Light quality: Hard vs Soft
+- lighting ratio | 조명비 | P2 Lighting ratio / quantified contrast
+- key-to-fill ratio | 키-필 비율 | P2 Lighting ratio / quantified contrast
+- 2:1 (1-stop) | 2대1 저대비 | P2 Lighting ratio / quantified contrast
+- 3:1 (comedy look) | 3대1 코미디 룩 | P2 Lighting ratio / quantified contrast
+- 4:1 (2-stop) | 4대1 자연 대비 | P2 Lighting ratio / quantified contrast
+- 8:1 (dramatic) | 8대1 드라마틱 | P2 Lighting ratio / quantified contrast
+- no-fill (foreboding) | 무필·불길 | P2 Lighting ratio / quantified contrast
+- high-key | 하이키 | P2 Lighting ratio / quantified contrast
+- low-key | 로우키 | P2 Lighting ratio / quantified contrast
+- Rembrandt lighting | 렘브란트 | P2 Portrait lighting setups
+- Rembrandt patch | 렘브란트 패치 | P2 Portrait lighting setups
+- butterfly / paramount | 버터플라이·파라마운트 | P2 Portrait lighting setups
+- loop lighting | 루프 | P2 Portrait lighting setups
+- split lighting | 스플릿 | P2 Portrait lighting setups
+- broad lighting | 브로드 | P2 Portrait lighting setups
+- short lighting | 쇼트 | P2 Portrait lighting setups
+- catchlight | 캐치라이트 | P2 Portrait lighting setups
+- softbox | 소프트박스 | P2 Visual signatures by modifier
+- octabox | 옥타박스 | P2 Visual signatures by modifier
+- strip box / strip softbox | 스트립 박스 | P2 Visual signatures by modifier
+- beauty dish | 뷰티 디시 | P2 Visual signatures by modifier
+- umbrella | 엄브렐러 | P2 Visual signatures by modifier
+- honeycomb grid | 허니콤 그리드 | P2 Visual signatures by modifier
+- egg crate | 에그크레이트 | P2 Visual signatures by modifier
+- snoot | 스누트 | P2 Visual signatures by modifier
+- barn doors | 반돌 | P2 Visual signatures by modifier
+- flag / gobo | 플래그·고보 | P2 Visual signatures by modifier
+- negative fill | 네거티브 필 | P2 Visual signatures by modifier
+- scrim | 스크림 | P2 Visual signatures by modifier
+- silk | 실크 | P2 Visual signatures by modifier
+- cookie / cucoloris | 쿠키·쿠컬로리스 | P2 Visual signatures by modifier
+- fresnel | 프레넬 | P2 Visual signatures by modifier
+- open face | 오픈 페이스 | P2 Visual signatures by modifier
+- duvetyne | 듀브틴 | P2 Visual signatures by modifier
+- reflector / bounce | 리플렉터·바운스 | P2 Visual signatures by modifier
+- feathering | 페더링 | P2 Visual signatures by modifier
+- direct sunlight | 직사광 | P2 Natural light / time of day
+- overcast | 흐린 날 | P2 Natural light / time of day
+- golden hour / magic hour | 골든아워·매직아워 | P2 Natural light / time of day
+- blue hour | 블루아워 | P2 Natural light / time of day
+- open shade | 오픈 셰이드 | P2 Natural light / time of day
+- window light | 윈도우 라이트 | P2 Natural light / time of day
+- dappled light | 대플드 라이트 | P2 Natural light / time of day
+- color temperature | 색온도 | P2 Color temperature anchors
+- candle / sunrise-sunset | 촛불·일출일몰 | P2 Color temperature anchors
+- tungsten / studio lamp | 텅스텐·스튜디오 램프 | P2 Color temperature anchors
+- daylight / electronic flash | 데이라이트·플래시 | P2 Color temperature anchors
+- clear-sky shade | 맑은 하늘 그늘 | P2 Color temperature anchors
+- warm vs cool | 웜·쿨 명명 | P2 Color temperature anchors
+- practical light | 프랙티컬 | P2 Motivated / Practical / Available
+- motivated light | 모티베이티드 | P2 Motivated / Practical / Available
+- available / natural light | 어베일러블·자연광 | P2 Motivated / Practical / Available
+- chiaroscuro | 키아로스쿠로 | P2 Cinematic lighting
+- tenebrism | 테네브리즘 | P2 Cinematic lighting
+- low-key noir | 로우키 누아르 | P2 Cinematic lighting
+- Rembrandt as chiaroscuro | 렘브란트=키아로스쿠로 사진판 | P2 Cinematic lighting
+- silhouette | 실루엣 | P2 Cinematic lighting
+- backlit | 백릿 | P2 Cinematic lighting
+- god rays / crepuscular | 갓레이·박명광선 | P2 Cinematic lighting
+- volumetric / atmospheric | 볼류메트릭·대기광 | P2 Cinematic lighting
+- mired axis | 미레드 축 | P3 Slot A: color temperature / white balance axis
+- Full CT Blue (CTB 201) | 풀 CTB | P3 Slot A: color temperature / white balance axis
+- CTB fraction ladder | CTB 분수 사다리 | P3 Slot A: color temperature / white balance axis
+- Full CT Orange (CTO 204) | 풀 CTO | P3 Slot A: color temperature / white balance axis
+- CTO fraction ladder | CTO 분수 사다리 | P3 Slot A: color temperature / white balance axis
+- CT Straw (CTS) | CT 스트로 | P3 Slot A: color temperature / white balance axis
+- warm cast | 웜 캐스트 | P3 Slot A: color temperature / white balance axis
+- cool cast | 쿨 캐스트 | P3 Slot A: color temperature / white balance axis
+- mixed lighting | 혼합 조명 | P3 Slot A: color temperature / white balance axis
+- tungsten/daylight cross | 텅스텐·데이라이트 크로스 | P3 Slot A: color temperature / white balance axis
+- high-kelvin skylight | 하이켈빈 스카이라이트 | P3 Slot A: color temperature / white balance axis
+- golden hour | 골든아워 | P3 Slot A: color temperature / white balance axis
+- blue hour | 블루아워 | P3 Slot A: color temperature / white balance axis
+- plus green / minus green | 플러스/마이너스 그린 | P3 Slot B: green-magenta axis
+- Minusgreen gel | 마이너스그린 젤 | P3 Slot B: green-magenta axis
+- Plusgreen gel | 플러스그린 젤 | P3 Slot B: green-magenta axis
+- Fluorofilter | 플루오로필터 | P3 Slot B: green-magenta axis
+- CC magenta / CC green units | CC 마젠타/그린 단위 | P3 Slot B: green-magenta axis
+- fluorescent green cast | 형광 초록 캐스트 | P3 Slot B: green-magenta axis
+- teal and orange | 틸 앤드 오렌지 | P3 Slot C: Grading Looks lineage
+- bleach bypass | 블리치 바이패스 | P3 Slot C: Grading Looks lineage
+- silver retention (ENR/ACE/CCE) | 실버 리텐션 | P3 Slot C: Grading Looks lineage
+- cross-process | 크로스 프로세스 | P3 Slot C: Grading Looks lineage
+- day-for-night | 데이 포 나이트 | P3 Slot C: Grading Looks lineage
+- film noir tone | 필름 누아르 톤 | P3 Slot C: Grading Looks lineage
+- desaturated / muted | 탈채도·뮤트 | P3 Slot C: Grading Looks lineage
+- high saturation commercial | 고채도 커머셜 | P3 Slot C: Grading Looks lineage
+- color grading | 컬러 그레이딩 | P3 Slot C: Grading Looks lineage
+- split toning | 스플릿 토닝 | P3 Slot C: Grading Looks lineage
+- cinematic haze | 시네마틱 헤이즈 | P3 Slot C: Grading Looks lineage
+- ASC CDL / ACES / LUT | 색관리 용어(CDL/ACES/LUT) | P3 Slot C: Grading Looks lineage
+- Kodak Portra 400 | 코닥 포트라 400 | P3 Slot D: Film Stock Signatures
+- Kodak Portra 160 | 코닥 포트라 160 | P3 Slot D: Film Stock Signatures
+- Kodak Portra 800 | 코닥 포트라 800 | P3 Slot D: Film Stock Signatures
+- Kodak Ektar 100 | 코닥 엑타 100 | P3 Slot D: Film Stock Signatures
+- Kodak Gold 200 | 코닥 골드 200 | P3 Slot D: Film Stock Signatures
+- Kodak Tri-X 400 | 코닥 트라이-X | P3 Slot D: Film Stock Signatures
+- Kodak Vision3 500T | 코닥 비전3 500T | P3 Slot D: Film Stock Signatures
+- Fuji Velvia (RVP) | 후지 벨비아 | P3 Slot D: Film Stock Signatures
+- Fuji Velvia 100 | 후지 벨비아 100 | P3 Slot D: Film Stock Signatures
+- Fuji Velvia 100F | 후지 벨비아 100F | P3 Slot D: Film Stock Signatures
+- Fuji Provia 100F | 후지 프로비아 100F | P3 Slot D: Film Stock Signatures
+- Fuji Astia 100F | 후지 아스티아 100F | P3 Slot D: Film Stock Signatures
+- Fuji Provia 400F | 후지 프로비아 400F | P3 Slot D: Film Stock Signatures
+- Fujicolor Pro 400H | 후지컬러 프로 400H | P3 Slot D: Film Stock Signatures
+- Fuji Superia / Reala | 후지 수페리아/리얼라 | P3 Slot D: Film Stock Signatures
+- Cinestill 500T | 시네스틸 500T | P3 Slot D: Film Stock Signatures
+- Cinestill 800T | 시네스틸 800T | P3 Slot D: Film Stock Signatures
+- Ilford HP5 Plus | 일포드 HP5 플러스 | P3 Slot D: Film Stock Signatures
+- skin tone density standard | 스킨톤 밀도 기준 | P3 Slot E: commercial retouching color practice
+- brand color matching | 브랜드 컬러 매칭 | P3 Slot E: commercial retouching color practice
+- AI skin tone bias (caution) | AI 스킨톤 편향 주의 | P3 Slot E: commercial retouching color practice
+- close-up | 클로즈업 | P4 A. distance / view / composition
+- medium-shot | 미디엄샷 | P4 A. distance / view / composition
+- wide-shot | 와이드샷 | P4 A. distance / view / composition
+- extreme-close-up | 극근접샷 | P4 A. distance / view / composition
+- eye-level | 아이레벨 | P4 A. distance / view / composition
+- high-angle | 하이앵글 | P4 A. distance / view / composition
+- low-angle | 로우앵글 | P4 A. distance / view / composition
+- dutch-angle | 더치앵글 | P4 A. distance / view / composition
+- overhead-shot | 오버헤드샷 | P4 A. distance / view / composition
+- rule-of-thirds | 삼분할 법칙 | P4 A. distance / view / composition
+- leading-lines | 선도선 | P4 A. distance / view / composition
+- negative-space | 음의 공간 | P4 A. distance / view / composition
+- layering | 레이어링 | P4 A. distance / view / composition
+- aspect-ratio-169 | 16:9 화면비 | P4 A. distance / view / composition
+- aspect-ratio-239 | 2.39:1 시네마스코프 | P4 A. distance / view / composition
+- aspect-ratio-square | 1:1 정사각형 | P4 A. distance / view / composition
+- aspect-ratio-vertical | 9:16 세로형 | P4 A. distance / view / composition
+- 180-degree-rule | 180도 규칙 | P4 A. distance / view / composition
+- crossing-the-line | 선 넘기 | P4 A. distance / view / composition
+- safety-zone | 안전역 | P4 A. distance / view / composition
+- screen-direction-left-to-right | 화면 방향성: 좌→우 | P4 A. distance / view / composition
+- perspective-compression | 원근 압축 | P4 A. distance / view / composition
+- perspective-exaggeration | 원근 과장 | P4 A. distance / view / composition
+- rack-focus | 랙 포커스 | P4 A. distance / view / composition
+- frame-within-frame | 액자 구도 | P4 A. distance / view / composition
+- front-view | 정면 뷰 | P4 A. distance / view / composition
+- three-quarter-view | 3/4 뷰 | P4 A. distance / view / composition
+- side-profile-view | 측면 프로필 뷰 | P4 A. distance / view / composition
+- rear-view | 후면 뷰 | P4 A. distance / view / composition
+- copy-safe-left | 왼쪽 카피 안전 구도 | P4 A. distance / view / composition
+- copy-safe-right | 오른쪽 카피 안전 구도 | P4 A. distance / view / composition
+- hero-copy-safe-shot | 카피 안전 히어로 샷 | P4 B. web editorial shot roles
+- pdp-primary-shot | PDP 기본 제품 샷 | P4 B. web editorial shot roles
+- feature-explainer-shot | 기능 설명 샷 | P4 B. web editorial shot roles
+- detail-proof-shot | 디테일 증거 샷 | P4 B. web editorial shot roles
+- collection-grid-shot | 컬렉션 그리드 샷 | P4 B. web editorial shot roles
+- scale-in-context-shot | 맥락 속 스케일 샷 | P4 B. web editorial shot roles
+- product-angle-sequence | 제품 다각도 시퀀스 | P4 B. web editorial shot roles
+- glossy | 광택 | P5 Surface Texture
+- matte | 무광 | P5 Surface Texture
+- satin | 새틴 | P5 Surface Texture
+- metal-raking | 금속 래킹 라이트 | P5 Material-Specific Lighting
+- glass-backlighting | 유리 백라이팅 | P5 Material-Specific Lighting
+- skin-subsurface-scattering | 인물 SSS | P5 Material-Specific Lighting
+- fabric-layered-3point | 직물 3점 조명 | P5 Material-Specific Lighting
+- specular-control | 스펙큘러 제어 | P5 Reflection Management
+- diffuse-softening | 확산 연화 | P5 Reflection Management
+- polarization-filter | 편광 필터 | P5 Reflection Management
+- glass-wavelength | 유리 파장 분산 | P5 Translucency & Refraction
+- liquid-surface-tension | 액체 표면장력 | P5 Translucency & Refraction
+- caustics-projection | 광학 반사 패턴 | P5 Translucency & Refraction
+- black-on-black | 검은색 위의 검은색 | P5 Extreme Cases
+- white-on-white | 흰색 위의 흰색 | P5 Extreme Cases
+- mirror-surface | 거울 표면 | P5 Extreme Cases
+- pore-detail-macro | 모공 디테일 매크로 | P5 Skin Rendering
+- waxy-skin-avoidance | 왁스 피부 회피 | P5 Skin Rendering
+- steam-effect-window | 스팀 효과 윈도우 | P5 Food Styling
+- raking-light-crumb | 래킹 라이트 빵가루 | P5 Food Styling
+- facet-capture | 면(facet) 포착 | P5 Jewelry & Metal
+- micro-scratches-raking | 미세 스크래치 래킹 | P5 Jewelry & Metal
+- plastic-skin-detection | 플라스틱 피부 탐지 | P5 AI Failure Patterns
+- impossible-shadow-direction | 불가능한 그림자 방향성 | P5 AI Failure Patterns
+- reflection-direction-violation | 반사 방향성 위반 | P5 AI Failure Patterns
+- hurrell-style | 허렐 스타일 | P6 Named Looks
+- rembrandt-lighting | 렘브란트 라이팅 | P6 Named Looks
+- butterfly-lighting | 나비 조명 | P6 Named Looks
+- loop-lighting | 루프 조명 | P6 Named Looks
+- split-lighting | 스플릿 조명 | P6 Named Looks
+- paramount-lighting | 파라마운트 조명 | P6 Named Looks
+- film-noir-shadow-play | 필름 누아르 그림자놀이 | P6 Named Looks
+- commercial-beauty-standard | 커머셜 뷰티 스탠다드 | P6 Named Looks
+- teal-and-orange-grade | 틸 앤드 오렌지 그레이드 | P6 Grading Looks
+- bleach-bypass-look | 표백 우회 룩 | P6 Grading Looks
+- day-for-night-grade | 데이 포 나이트 그레이드 | P6 Grading Looks
+- high-key-commercial | 하이키 커머셜 | P6 Grading Looks
+- low-key-dramatic | 로우키 드라마틱 | P6 Grading Looks
+- cross-platform-standard | 크로스 플랫폼 표준 그레이드 | P6 Grading Looks
+- golden-hour-tone | 골든아워 톤 | P6 Cinematic Tone
+- blue-hour-tone | 블루아워 톤 | P6 Cinematic Tone
+- cinematic-haze | 시네마틱 헤이즈 | P6 Cinematic Tone
+- desaturated-muted | 탈채도·뮤트 톤 | P6 Cinematic Tone
+- split-toning | 스플릿 토닝 | P6 Cinematic Tone
+- high-contrast-noir-modern | 고대비 누아르 모던 | P6 Cinematic Tone
+- chiaroscuro-Renaissance | 키아로스쿠로: 르네상스 | P6 Painting Techniques
+- impressionist-diffuse | 인상파 확산 톤 | P6 Painting Techniques
+- baroque-drama | 바로크 드라마 | P6 Painting Techniques
+- hyperrealism-precision | 하이퍼리얼리즘: 정밀 사실주의 | P6 Painting Techniques
+- documentary-naturalism | 다큐멘터리 자연주의 | P6 Painting Techniques
+- product-launch-hero | 제품 출시 히어로 | P7 Product, Tech & Home
+- repairable-tech-demonstration | 수리 가능 테크 데모 | P7 Product, Tech & Home
+- home-object-contextual-editorial | 홈 오브젝트 맥락 에디토리얼 | P7 Product, Tech & Home
+- ecommerce-fit-lookbook | 이커머스 핏 룩북 | P7 Fashion, Apparel & Footwear
+- movement-fashion-editorial | 움직임 패션 에디토리얼 | P7 Fashion, Apparel & Footwear
+- apparel-construction-detail | 의류 구조 디테일 | P7 Fashion, Apparel & Footwear
+- menu-texture-hero | 메뉴 식감 히어로 | P7 Food, Beverage & Hospitality
+- beverage-ritual-editorial | 음료 리추얼 에디토리얼 | P7 Food, Beverage & Hospitality
+- tableside-service-moment | 테이블사이드 서비스 순간 | P7 Food, Beverage & Hospitality
+- skincare-ritual-editorial | 스킨케어 리추얼 에디토리얼 | P7 Beauty, Skin & Hair
+- color-swatch-catalog | 컬러 스와치 카탈로그 | P7 Beauty, Skin & Hair
+- hair-scalp-evidence-detail | 헤어·두피 증거 디테일 | P7 Beauty, Skin & Hair
+- studio-vehicle-launch | 스튜디오 차량 출시 | P7 Automotive & Mobility
+- road-use-lifestyle | 도로 사용 라이프스타일 | P7 Automotive & Mobility
+- cockpit-cmf-detail | 콕핏 CMF 디테일 | P7 Automotive & Mobility
+- exterior-context-hero | 건축 외부 맥락 히어로 | P7 Architecture, Interior & Retail
+- hospitality-interior-story | 호스피탈리티 인테리어 스토리 | P7 Architecture, Interior & Retail
+- retail-system-documentation | 리테일 시스템 기록 | P7 Architecture, Interior & Retail
+- lived-in-home-routine | 생활감 있는 홈 루틴 | P7 Lifestyle, Travel & Workplace
+- travel-threshold-story | 여행 문턱 스토리 | P7 Lifestyle, Travel & Workplace
+- workplace-collaboration-editorial | 워크플레이스 협업 에디토리얼 | P7 Lifestyle, Travel & Workplace
+- neutral-profile-portrait | 중립 프로필 인물 | P7 Portrait, Editorial & Culture
+- environmental-maker-portrait | 환경형 메이커 인물 | P7 Portrait, Editorial & Culture
+- culture-performance-editorial | 문화·공연 에디토리얼 | P7 Portrait, Editorial & Culture
+- jewelry-campaign-hero | 주얼리 캠페인 히어로 | P7 Jewelry, Watch & Luxury Craft
+- watch-movement-detail | 워치 무브먼트 디테일 | P7 Jewelry, Watch & Luxury Craft
+- luxury-craft-process | 럭셔리 공예 과정 | P7 Jewelry, Watch & Luxury Craft
+- workshop-process-documentary | 워크숍 과정 다큐멘터리 | P7 Documentary, Maker & Process
+- repair-disassembly-story | 수리·분해 스토리 | P7 Documentary, Maker & Process
+- provenance-material-process | 소재 출처·공정 기록 | P7 Documentary, Maker & Process
+- athlete-performance-action | 선수 퍼포먼스 액션 | P7 Sports & Outdoor
+- outdoor-gear-field-use | 아웃도어 장비 현장 사용 | P7 Sports & Outdoor
+- microadventure-camp-story | 마이크로어드벤처 캠프 스토리 | P7 Sports & Outdoor
+- modular-set-campaign | 모듈형 세트 캠페인 | P7 Conceptual Staged Production
+- miniature-world-composite | 미니어처 월드 합성 | P7 Conceptual Staged Production
+- controlled-metaphor-still-life | 통제된 은유 정물 | P7 Conceptual Staged Production
+- controlled-studio-production | 통제형 스튜디오 프로덕션 | P7 Production Context
+- on-location-ambient-production | 온로케이션 환경광 프로덕션 | P7 Production Context
+- aerial-context-production | 항공 맥락 프로덕션 | P7 Production Context
+- underwater-field-production | 수중 필드 프로덕션 | P7 Production Context
+- 2026-hair-makeup-trends | 2026 헤어·메이크업 트렌드 | P8 Styling
+- wardrobe-coordination-fit | 의류 조정·핏 | P8 Styling
+- accessory-jewelry-coordination | 악세서리·주얼리 조정 | P8 Styling
+- eco-conscious-sustainable | 친환경·지속 가능 스타일링 | P8 Styling
+- custom-set-vs-location-tradeoff | 커스텀 세트 vs 로케이션 선택 | P8 Set/Location
+- set-composition-brand-integration | 세트 구성·브랜드 통합 | P8 Set/Location
+- modular-construction-reconfiguration | 모듈식 구성·재배치 | P8 Set/Location
+- real-vs-miniature-decision | 실세트 vs 미니어처 판단 | P8 Set/Location
+- basic-corrections-exposure-color | 기본 보정: 노출/색/그림자 | P8 Retouching
+- product-cleanup-defect-removal | 제품 정리: 결함 제거 | P8 Retouching
+- advanced-ghost-mannequin | 고급: 고스트 마네킹 | P8 Retouching
+- skin-retouching-blemish-removal | 피부 리터칭: 잡티 제거 | P8 Retouching
+- invisible-retouching-standard | 무시 리터칭 표준 | P8 Retouching
+- source-quality-constraints | 소스 품질 제약 | P8 Retouching
+- hdr-3d-lut-grading | HDR·3D LUT 그레이딩 | P8 Color Grading
+- style-guide-documentation | 스타일 가이드 문서화 | P8 Color Grading
+- mood-association-warm-cool | 무드 연관: 따뜻함/시원함 | P8 Color Grading
+- brand-identity-through-grading | 브랜드 정체성·그레이딩 | P8 Color Grading
+- basic-vs-creative-phases | 기본 vs 창작 그레이딩 단계 분리 | P8 Color Grading
+- preset-efficiency | 프리셋 효율성 | P8 Color Grading
+- cross-platform-color-match | 크로스 플랫폼 색 일치 | P8 Color Grading
+- preproduction-timeline | 프리프로덕션 타이밍 | P8 Production Timing
+- shooting-timeline | 촬영 타이밍 | P8 Production Timing
+- post-timeline | 포스트 타이밍 | P8 Production Timing
+- client-communication-checkpoints | 클라이언트 커뮤니케이션 체크포인트 | P8 Production Timing
+- film grain (Print Grain Index) | 필름 그레인 | P9 film texture & processing
+- halation | 할레이션 | P9 film texture & processing
+- RMS granularity | RMS 그래뉼래러티 | P9 film texture & processing
+- expired film | 만료 필름 | P9 film texture & processing
+- rem-jet backing | 렘젯 백킹 | P9 film texture & processing
+- subsurface-scattering-ratio | SSS 비율 정상화 | P10 Skin Texture
+- pore-asymmetry-detection | 모공 비대칭 탐지 | P10 Skin Texture
+- macro-magnification-threshold | 매크로 정밀도 임계값 | P10 Skin Texture
+- wax-plastic-avoidance | 왁스/플라스틱 피부 회피 | P10 Skin Texture
+- uncanny-valley-pore-pattern | 언캐니 밸리: 모공 패턴 | P10 Skin Texture
+- specular-consistency | 스펙큘러 일관성 | P10 Skin Texture
+- skin-tone-gradient | 피부톤 자연 그라데이션 | P10 Skin Texture
+- capillary-blood-flow-signals | 모세혈관 혈류 신호 | P10 Skin Texture
+- single-light-source-consistency | 단일 광원 일관성 | P10 Shadow Physics
+- impossible-shadow-direction | 불가능한 그림자 방향 | P10 Shadow Physics
+- shadow-falloff-continuity | 그림자 페이드 연속성 | P10 Shadow Physics
+- ground-plane-shadow-mapping | 바닥면 그림자 맵핑 | P10 Shadow Physics
+- multiple-object-shadow-logic | 다중 객체 그림자 논리 | P10 Shadow Physics
+- occlusion-shadow-accuracy | 폐색(occlusion) 그림자 정확도 | P10 Shadow Physics
+- reflection-angle-law | 반사각 법칙 준수 | P10 Reflection Validation
+- mirror-surface-camera-environment | 거울 표면: 카메라·환경 노출 | P10 Reflection Validation
+- glass-refraction-plausibility | 유리 굴절 타당성 | P10 Reflection Validation
+- specular-reflection-position | 스펙큘러 반사 위치 | P10 Reflection Validation
+- size-depth-consistency | 크기·깊이 일관성 | P10 Perspective Consistency
+- line-convergence-accuracy | 선-집약 정확도 | P10 Perspective Consistency
+- camera-angle-internal-consistency | 카메라 앵글 내부 일관성 | P10 Perspective Consistency
+- vanishing-point-alignment | 소실점 정렬 | P10 Perspective Consistency
+- crushed-black-realism | 검은색 과잉 회피: '톤 뭉개짐' | P10 Tone Avoidance
+- extreme-highlight-clipping | 극도 하이라이트 클리핑 | P10 Tone Avoidance
+- histogram-entropy-distribution | 히스토그램 엔트로피 분포 | P10 AI Forensics

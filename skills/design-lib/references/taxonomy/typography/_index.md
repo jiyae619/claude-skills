@@ -1,0 +1,69 @@
+# Typography Taxonomy index (66 keywords)
+name | Korean alias | part and category. Open the matching P-file for the full record.
+
+- Modular Scale | 모듈러 스케일 | P1 Type Scale
+- Vertical Rhythm | 수직 리듬 | P1 Type Scale
+- Baseline Grid | 베이스라인 그리드 | P1 Type Scale
+- Visual Hierarchy | 시각 위계 | P1 Hierarchy
+- Size Contrast | 크기 대비 | P1 Hierarchy
+- Weight Contrast | 굵기 대비 | P1 Hierarchy
+- rem (root em) | rem 단위 | P1 Units & Measure
+- ch unit | ch 단위 | P1 Units & Measure
+- CPL (Characters Per Line) | 줄당 글자 수 | P1 Units & Measure
+- x-height | 엑스하이트 | P1 Type Anatomy
+- Cap height | 캡하이트 | P1 Type Anatomy
+- Counter & Aperture | 카운터·어퍼처 | P1 Type Anatomy
+- Stroke Contrast | 획 대비 | P1 Type Anatomy
+- Humanist / Venetian Serif | 휴머니스트 세리프 | P2 Latin Classification (Vox-ATypI)
+- Garalde Serif | 개럴드 세리프 | P2 Latin Classification (Vox-ATypI)
+- Transitional Serif | 트랜지셔널 세리프 | P2 Latin Classification (Vox-ATypI)
+- Didone Serif | 디돈 세리프 | P2 Latin Classification (Vox-ATypI)
+- Slab Serif | 슬랩 세리프 | P2 Latin Classification (Vox-ATypI)
+- Grotesque / Neo-Grotesque Sans | 그로테스크 산세리프 | P2 Latin Classification (Vox-ATypI)
+- Humanist Sans | 휴머니스트 산세리프 | P2 Latin Classification (Vox-ATypI)
+- Geometric Sans | 지오메트릭 산세리프 | P2 Latin Classification (Vox-ATypI)
+- Myeongjo (Batang) | 명조 (바탕) | P2 Hangul Classification
+- Gothic (Dotum) | 고딕 (돋움) | P2 Hangul Classification
+- Handwriting | 손글씨 | P2 Hangul Classification
+- Display Hangul | 제목용 국문 | P2 Hangul Classification
+- Proportional vs Fixed-width Hangul | 비례폭·고정폭 한글 | P2 Hangul Classification
+- Display | 디스플레이 | P3 Role Tiers
+- Headline | 헤드라인 | P3 Role Tiers
+- Title | 타이틀 | P3 Role Tiers
+- Body | 본문 | P3 Role Tiers
+- Label | 라벨 | P3 Role Tiers
+- Line Length (Measure) | 줄길이 (measure) | P4 Measure & Leading
+- Leading (line-height) | 행간 (leading) | P4 Measure & Leading
+- Justified Minimum | 양끝맞춤 하한 | P4 Measure & Leading
+- Hyphenation | 하이프네이션 | P4 Measure & Leading
+- Tracking (letter-spacing) | 자간 (tracking) | P4 Tracking & Hangul Setting
+- Jangpyeong (width scaling) | 장평 | P4 Tracking & Hangul Setting
+- word-break: keep-all | 줄바꿈 (keep-all) | P4 Tracking & Hangul Setting
+- Paragraph Indent | 들여짜기 | P4 Tracking & Hangul Setting
+- Tabular Numbers | 고정폭 숫자 | P4 Micro-typography (OpenType)
+- Oldstyle Numbers | 올드스타일 숫자 | P4 Micro-typography (OpenType)
+- Slashed Zero | 슬래시 제로 | P4 Micro-typography (OpenType)
+- font-feature-settings | 폰트 피처 설정 | P4 Micro-typography (OpenType)
+- text-wrap: balance | 균형 줄바꿈 | P4 Line Wrapping
+- text-wrap: pretty | 고아단어 방지 | P4 Line Wrapping
+- Fluid Typography (clamp) | 유동 타이포 (clamp) | P5 Fluid & Variable
+- Variable Fonts | 가변 폰트 | P5 Fluid & Variable
+- Optical Sizing (opsz) | 광학 사이징 (opsz) | P5 Fluid & Variable
+- Container Query Units (cqi) | 컨테이너 쿼리 단위 | P5 Container Responsive
+- font-display | 폰트 디스플레이 | P5 Font Loading & CLS
+- FOUT / FOIT | 폰트 깜빡임 | P5 Font Loading & CLS
+- Fallback Metrics (CLS) | 폴백 메트릭 정합 | P5 Font Loading & CLS
+- Hangul-Latin Mixed Setting | 한영 섞어짜기 | P6 Korean-Latin Pairing
+- Latin Scale Adjustment | 라틴 크기 보정 | P6 Korean-Latin Pairing
+- Baseline Shift (pairing) | 기준선 보정 | P6 Korean-Latin Pairing
+- Stroke Weight Match | 획 굵기 맞춤 | P6 Korean-Latin Pairing
+- Serif + Sans Pairing | 세리프·산스 페어링 | P6 Style Pairing
+- Neo-serif + Monospace Pairing | 네오세리프·모노 페어링 | P6 Style Pairing
+- Style Match | 양식 매칭 | P6 Style Pairing
+- Kinetic Typography | 키네틱 타이포그래피 | P7 Expressive Type
+- Oversized Display | 오버사이즈 디스플레이 | P7 Expressive Type
+- Brutalist Typography | 브루탈리스트 타이포 | P7 Expressive Type
+- Anti-design Typography | 안티디자인 타이포 | P7 Expressive Type
+- Deconstructed / Experimental Type | 해체 타이포 | P7 Deconstruction
+- Overlapping / Layered Type | 중첩 레이어 타이포 | P7 Deconstruction
+- Reverse / Disrupted Reading | 역방향·비선형 읽기 | P7 Deconstruction

@@ -14,9 +14,17 @@ You are in **converging** mode. A direction exists; the user wants targeted refi
 
 ## Required reading
 
-Before editing, Read the relevant section(s) of `../design-lib.md` for the element being changed (e.g. §Motion for a hover tweak, §Typography for text adjustments, §Spacing for layout fixes). You don't need the whole file — just what's relevant.
+Before editing, Read the relevant section(s) of `../design-lib/core.md` for the element being changed (e.g. §Motion for a hover tweak, §Typography for text adjustments, §Spacing for layout fixes). You don't need the whole file — just what's relevant.
 
-For depth on the specific element type, Read `../make-interfaces-feel-better/SKILL.md` (polish recipes with values) or `../emil-design-eng/SKILL.md` (deeper craft).
+For deeper craft on the specific element type (springs, gesture work, performance edge cases), Read `../emil-design-eng/SKILL.md`. The polish recipes with values now live in `../design-lib/core.md`.
+
+## Slop gate and taxonomy (scoped to the edit)
+
+The gate and the taxonomy apply to **what you change**, never to the rest of the file. Rule 1 still holds.
+
+- **Before editing:** if the change adds or swaps a named pattern (a gradient, glow, hero alignment, accent color, font, icon set, card style), look it up in `../design-lib/references/slop/_index.md`. A strong entry needs a stated reason to keep; otherwise use one of its `escape` keywords.
+- **Taxonomy:** when the user asks for an alternative ("make this feel different", "a better hover", "another layout for this row"), open the matching `../design-lib/references/taxonomy/<name>/_index.md` and offer 2-3 named options for the pointed element only, with the keyword and its taxonomy. For a random draw use `python3 -I ../design-lib/scripts/variations.py --tax <name> --category "<substring>" -n 3` and paste each full record unfiltered. Never widen the change beyond the element.
+- **After editing:** Read `../design-lib/references/slop/gate.md` again, then run `python3 -I ../design-lib/scripts/slop_check.py <file>` and `python3 -I ../design-lib/scripts/ui_check.py <file>`. Read only the hits on lines you changed (the scripts print line numbers). A strong hit on your change blocks "done" until fixed or justified. Hits on lines you did not touch are not reported unless the user asks for an audit; say once, "Other hits exist outside this edit; run review to see them", and stop.
 
 ## Rules
 
@@ -38,4 +46,4 @@ For depth on the specific element type, Read `../make-interfaces-feel-better/SKI
 Start with:
 > **Pinpoint mode** — editing [specific element]
 
-Then show the change, brief reasoning, and apply it.
+Then show the change, brief reasoning, and apply it. End with one line: **Gate (this edit only):** slop_check and ui_check results on the changed lines, each hit kept or dismissed with a reason, or "no hits on changed lines".
