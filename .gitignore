@@ -6,3 +6,7 @@
 
 # Private notes: loaded by skills when present, never committed
 *.local.md
+
+# Python bytecode
+__pycache__/
+*.pyc
