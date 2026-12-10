@@ -1,0 +1,2 @@
+@media (hover: hover) { a:hover{color:red} .x:hover{opacity:.8} }
+@media (hover:hover) and (pointer:fine){ .y:hover{opacity:.5} }

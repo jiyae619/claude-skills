@@ -1,0 +1,33 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>probe test</title>
+<style>body{margin:20px;font:16px sans-serif;background:#fff}p{margin:6px 0}
+.big{font-size:24px}.dark{background:#111;padding:6px}.grad{background:linear-gradient(#fff,#ddd)}
+#verdict{font:600 20px monospace;padding:10px;margin-bottom:14px;border:2px solid}</style></head><body>
+<div id="verdict">running</div>
+<!-- Expected: contrast fails = C1 (2.32), C3 (4.48, just under 4.5), C5 (large, 2.32 under 3), C6 (rgba text blends to 2.85).
+     Passes = C2 (4.54, just over), C4 (large 3.54), C7 (light on dark). C8 is a gradient: counted unknown. C9 is hidden: ignored.
+     Hit area fails = b2 (39 wide), b3 (30 tall). b1 is 44 and passes. noName = b4 (empty button). -->
+<p id="c1" style="color:#aaaaaa">C1 #aaa on white</p>
+<p id="c2" style="color:#767676">C2 #767676 on white</p>
+<p id="c3" style="color:#777777">C3 #777 on white</p>
+<p id="c4" class="big" style="color:#888888">C4 large #888</p>
+<p id="c5" class="big" style="color:#aaaaaa">C5 large #aaa</p>
+<p id="c6" style="color:rgba(0,0,0,.4)">C6 40 percent black</p>
+<div class="dark"><p id="c7" style="color:#f2f2f2;margin:0">C7 light on dark</p></div>
+<div class="grad"><p id="c8" style="color:#999;margin:0">C8 over gradient</p></div>
+<p id="c9" style="color:#ccc;display:none">C9 hidden</p>
+<button id="b1" style="width:44px;height:44px">ok</button>
+<button id="b2" style="width:39px;height:44px">w39</button>
+<a id="b3" href="/x" style="display:inline-block;height:30px">short link</a>
+<button id="b4" style="width:44px;height:44px"></button>
+<script>
+const r = /*PROBE*/;
+const want = {hitAreaFails:2, contrastFails:4, noName:1, overflowX:false, contrastUnknown:1};
+const got = r.summary;
+const wantIds = ['c1','c3','c5','c6'];
+const gotIds = r.contrast.map(s => s.match(/#(c\d)/)[1]).sort();
+const ok = Object.keys(want).every(k => got[k] === want[k]) && JSON.stringify(gotIds) === JSON.stringify(wantIds);
+const v = document.getElementById('verdict');
+v.textContent = (ok ? 'PASS' : 'FAIL') + ' ' + JSON.stringify(got) + ' ' + gotIds.join(',');
+v.style.color = ok ? '#0a6b2f' : '#b00020';
+document.title = (ok ? 'PASS' : 'FAIL') + ': probe test';
+</script></body></html>
