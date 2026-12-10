@@ -48,7 +48,7 @@ A cliche where the library's default look shows through with no style interventi
 - source: developersdigest
 
 #### Dead "Get Started" CTA (작동 안 하는 CTA)  `dead-cta`
-- detect: kind=code; signals=href="#", href=.#.; note=Includes empty onClick handlers. A representative signal of missing verification (no-verify)
+- detect: kind=code; signals=href="#", href='#'; note=Includes empty onClick handlers. A representative signal of missing verification (no-verify)
 - description: The "Get Started" button goes nowhere or loops back to the same page.
 - tell: A sign that clicks were not checked after generation.
 - whyDisliked: It does not actually work, so it instantly destroys trust.

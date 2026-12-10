@@ -23,7 +23,7 @@ Each entry in `P1` to `P8` has: `detect` (kind, regex `signals`, a `note` on how
 
 **After building** (on the files and the screenshot)
 
-1. **Code and hybrid entries:** search the built files for each entry's `signals` regex (Grep). For hybrid entries, read the candidate hits and keep only real ones. Phase 2 will turn this into a script; until then run it by hand and report the entries you checked.
+1. **Code and hybrid entries:** run `python3 -I ../../scripts/slop_check.py <built files>` (path from this folder; from a mode it is `../design-lib/scripts/slop_check.py`). It runs every entry's `signals` (JSX property names are also tried in CSS form), marks `code` hits DECISIVE and `hybrid` hits `confirm`, prints each hit's escapes, lists the judgment entries, and exits 1 on a strong hit. Read each `confirm` hit and keep only real ones. Do not substitute your own greps: a hand-picked list misses entries.
 2. **Judgment entries:** read the screenshot and the copy against each entry's `tell` and `note`. State which of them you decided by eye.
 3. Report: strong findings first, then weak as advisories. Strong findings block "done" until fixed or justified.
 

@@ -48,7 +48,7 @@ This forces the auditor to walk the wrapper-class chain. Most cross-page CSS bug
 - `:hover` declarations not wrapped in `@media (hover: hover)`.
 
 ### 5. **Audit** against each `design-lib/core.md` section as a checklist, using the screenshot as the source of truth:
-   - **Principles** — one bold decision, complexity matches ambition; run `../design-lib/references/slop/gate.md` (regex signals on the code, judgment entries on the screenshot) and report strong findings first
+   - **Principles** — one bold decision, complexity matches ambition; run `../design-lib/references/slop/gate.md` (`python3 -I ../design-lib/scripts/slop_check.py <files>` on the code, judgment entries on the screenshot) and report strong findings first
    - **Color** — specific hex values; layered transparency for atmosphere
    - **Typography** — smoothing, `text-wrap: balance/pretty`, tabular-nums, no generic system fonts unless intentional
    - **Spacing** — concentric radius, optical alignment, 40×40 hit areas, consistent rhythm

@@ -123,7 +123,7 @@ These came from `ce-frontend-design` and are not covered by the 62 entries. They
 
 ## Step 3: Slop gate on the output
 
-Run `gate.md` after building: regex signals for code and hybrid entries, a read of the screenshot and copy for judgment entries. Strong findings block "done" until fixed or justified. Weak findings are reported as advisories.
+Run `gate.md` after building: `python3 -I ../design-lib/scripts/slop_check.py <files>` for code and hybrid entries, then a read of the screenshot and copy for the judgment entries it lists (for example the cream, serif and warm-accent default). Strong findings block "done" until fixed or justified. Weak findings are reported as advisories.
 
 ## Step 4: Litmus checks
 

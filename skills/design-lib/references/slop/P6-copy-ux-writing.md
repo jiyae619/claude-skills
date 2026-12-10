@@ -38,7 +38,7 @@ A cliche of overusing stock phrases, formulaic constructions and particular punc
 - source: 925studios
 
 #### Rule of Three Everywhere (3의 법칙 남용)  `rule-of-three-everywhere`
-- detect: kind=hybrid; signals=하게. [가-힣]+하게. , , [a-z]+, and [a-z]+; note=Only the three-comma frame is regex-detectable; telling adjectives apart needs judgment. Use only as a weighted flag, never a binary verdict
+- detect: kind=hybrid; signals=하게. [가-힣]+하게. , ,\s[a-z]+,\sand\s[a-z]+; note=Only the three-comma frame is regex-detectable; telling adjectives apart needs judgment. Use only as a weighted flag, never a binary verdict
 - escapeNote: Use a group of three only when it reflects the real structure; otherwise cut it down to one concrete sentence.
 - description: Three adjectives and three short phrases repeat in every section, disguising itself as thorough.
 - tell: Groups of 3 repeat mechanically, regardless of content density.
@@ -48,7 +48,7 @@ A cliche of overusing stock phrases, formulaic constructions and particular punc
 - source: Wikipedia, Olivia Cal
 
 #### Not Just X but Y (대조 구문 반복)  `not-just-x-but-y`
-- detect: kind=code; signals=[Nn]ot just [^,.]+, but, 뿐만 아니라|단순한 [^,.]{1,20}가 아니라
+- detect: kind=code; signals=[Nn]ot just [^,.]+,\sbut, 뿐만 아니라|단순한 [^,.]{1,20}가 아니라
 - escapeNote: Drop the "not X but Y" contrast frame and describe the substance of Y directly.
 - description: Balanced contrast sentences of the "It is not just A, it is B" type repeat.
 - tell: A formulaic rhetorical structure that imitates depth.
